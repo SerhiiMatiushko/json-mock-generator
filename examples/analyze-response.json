@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "description": "The root is a JSON object with 19 documented path(s), including 3 nested object(s) and 1 array(s). The generated mock must preserve all paths, value types, nesting, and array shapes.",
+  "generationPrompt": "Create a new JSON document using the source JSON as the exact structural contract. Preserve every field name, nesting level, array length, and JSON type. Do not add or remove fields. Replace values with different, realistic mock values that follow the inferred business semantics. Return valid JSON only, without Markdown or explanations.\n\nField-specific rules:\n- customer (object): Keep the object and all of its existing fields unchanged in structure.\n- customer.id (string, uuid): Generate a new RFC 4122 UUID.\n- customer.email (string, email): Generate a different realistic, non-deliverable example email.",
+  "fields": [
+    {
+      "path": "customer",
+      "type": "object",
+      "format": "object",
+      "exampleValue": "Object with 8 field(s)",
+      "description": "Nested object containing details about customer.",
+      "mockGenerationRule": "Keep the object and all of its existing fields unchanged in structure."
+    },
+    {
+      "path": "customer.id",
+      "type": "string",
+      "format": "uuid",
+      "exampleValue": "c4c7ce98-7348-4b35-a85c-cbe7b3f60629",
+      "description": "Unique identifier for id.",
+      "mockGenerationRule": "Generate a new RFC 4122 UUID."
+    },
+    {
+      "path": "customer.email",
+      "type": "string",
+      "format": "email",
+      "exampleValue": "olena.koval@example.com",
+      "description": "Email address associated with email.",
+      "mockGenerationRule": "Generate a different realistic, non-deliverable example email."
+    }
+  ]
+}

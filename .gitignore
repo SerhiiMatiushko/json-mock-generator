@@ -1,0 +1,19 @@
+# Java
+backend/target/
+*.class
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/*.tsbuildinfo
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.iml
+
+# Secrets
+.env
+backend/.env

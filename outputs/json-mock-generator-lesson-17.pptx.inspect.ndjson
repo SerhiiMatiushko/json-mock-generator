@@ -1,0 +1,525 @@
+{"kind":"deck","id":"pr/jxhui5","name":"Deck"}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"simple-light-2","type":"master","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"TITLE","type":"title","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout2.xml","name":"TITLE_AND_BODY","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout3.xml","name":"SECTION_HEADER","type":"secHead","placeholders":[{"name":"title","type":"title"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout4.xml","name":"TITLE_AND_TWO_COLUMNS","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout5.xml","name":"TITLE_ONLY","type":"titleOnly","placeholders":[{"name":"title","type":"title"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout6.xml","name":"ONE_COLUMN_TEXT","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout7.xml","name":"MAIN_POINT","placeholders":[{"name":"title","type":"title"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout8.xml","name":"SECTION_TITLE_AND_DESCRIPTION","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout9.xml","name":"CAPTION_ONLY","placeholders":[{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout10.xml","name":"BIG_NUMBER","placeholders":[{"name":"title","type":"title","textPreview":"xx%"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout11.xml","name":"BLANK","type":"blank","placeholders":[{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster2.xml","name":"","type":"master"}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout12.xml","name":"DEFAULT"}
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster3.xml","name":"simple-light-2","type":"master","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout13.xml","name":"TITLE","type":"title","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout14.xml","name":"TITLE_AND_BODY","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout15.xml","name":"SECTION_HEADER","type":"secHead","placeholders":[{"name":"title","type":"title"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout16.xml","name":"TITLE_AND_TWO_COLUMNS","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout17.xml","name":"TITLE_ONLY","type":"titleOnly","placeholders":[{"name":"title","type":"title"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout18.xml","name":"ONE_COLUMN_TEXT","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout19.xml","name":"MAIN_POINT","placeholders":[{"name":"title","type":"title"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout20.xml","name":"SECTION_TITLE_AND_DESCRIPTION","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout21.xml","name":"CAPTION_ONLY","placeholders":[{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout22.xml","name":"BIG_NUMBER","placeholders":[{"name":"title","type":"title","textPreview":"xx%"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout23.xml","name":"BLANK","type":"blank","placeholders":[{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"slide","id":"sl/y90nupkv","slide":1,"title":"JSON Mock Data Generator","textShapes":4}
+{"kind":"textbox","id":"sh/kj2hcbel","slide":1,"name":"Google Shape;102;p1","text":"JSON Mock Data Generator","textPreview":"JSON Mock Data Generator","textChars":24,"textLines":1,"bbox":[36.62,43.1,890.96,135.75]}
+{"kind":"textbox","id":"sh/l4by5wv6","slide":1,"name":"Google Shape;103;p1","text":"Проєкт","textPreview":"Проєкт","textChars":6,"textLines":1,"bbox":[36.62,236.27,134.43,37.17]}
+{"kind":"textbox","id":"sh/654ze1wr","slide":1,"name":"Google Shape;104;p1","text":"Урок 17","textPreview":"Урок 17","textChars":7,"textLines":1,"bbox":[180.08,239.58,213.83,30.55]}
+{"kind":"textbox","id":"sh/76dg76dc","slide":1,"name":"Google Shape;105;p1","text":"Безпечні mock-дані\nбез зміни контракту","textPreview":"Безпечні mock-дані | без зміни контракту","textChars":38,"textLines":2,"bbox":[19.94,439.41,314.49,87.24]}
+{"kind":"image","id":"im/d4nmtg3m","slide":1,"name":"Google Shape;101;p1","bbox":[30.21,240.68,149.87,28.35]}
+{"kind":"notes","id":"nt/y90nupkv","slide":1,"text":""}
+{"kind":"slide","id":"sl/hwbqtkby","slide":2,"title":"JSON MOCK GENERATOR","textShapes":18}
+{"kind":"shape","id":"sh/vulkfep8","slide":2,"name":"Google Shape;123;p4","bbox":[0,59.52,292.8,480.48]}
+{"kind":"shape","id":"sh/3qdkjedk","slide":2,"name":"Google Shape;124;p4","bbox":[292.8,59.52,0,480.48]}
+{"kind":"textbox","id":"sh/5k32lo7a","slide":2,"name":"Google Shape;125;p4","text":"JSON MOCK GENERATOR","textPreview":"JSON MOCK GENERATOR","textChars":19,"textLines":1,"bbox":[19.2,76.8,254.4,24]}
+{"kind":"textbox","id":"sh/ihc3at8z","slide":2,"name":"Google Shape;126;p4","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[19.2,103.68,254.4,86.4]}
+{"kind":"shape","id":"sh/gn2lozu9","slide":2,"name":"Google Shape;127;p4","bbox":[19.2,198.72,254.4,0]}
+{"kind":"textbox","id":"sh/kna10zql","slide":2,"name":"Google Shape;128;p4","text":"Три результати","textPreview":"Три результати","textChars":14,"textLines":1,"bbox":[19.2,211.2,254.4,62.4]}
+{"kind":"textbox","id":"sh/loj294r6","slide":2,"name":"Google Shape;129;p4","text":"Рішення перетворює клієнтський JSON на безпечні mock-дані зі збереженням структури, типів і форматів.\n\nКлючове: працездатність без API-ключа, структурна перевірка кожного результату та опційне AI-збагачення.","textPreview":"Рішення перетворює клієнтський JSON на безпечні mock-дані зі збереженням структури, типів і форматів. |  | Ключове: працездатність без AP...","textChars":207,"textLines":3,"bbox":[19.2,282.24,254.4,249.6]}
+{"kind":"textbox","id":"sh/nu9wvmd0","slide":2,"name":"Google Shape;130;p4","text":"Доставлено: три перевірені результати","textPreview":"Доставлено: три перевірені результати","textChars":37,"textLines":1,"bbox":[9.5,3.84,960,55.69]}
+{"kind":"shape","id":"sh/76x4belk","slide":2,"name":"Google Shape;131;p4","bbox":[0,59.52,960,0]}
+{"kind":"textbox","id":"sh/9grexwv6","slide":2,"name":"Google Shape;132;p4","text":"ПРОЄКТ У ФАКТАХ  →","textPreview":"ПРОЄКТ У ФАКТАХ  →","textChars":18,"textLines":1,"bbox":[302.4,64.32,609.6,19.2]}
+{"kind":"shape","id":"sh/54f2943e","slide":2,"name":"Google Shape;133;p4","bbox":[302.4,86.4,609.6,0]}
+{"kind":"shape","id":"sh/zq9wrmd4","slide":2,"name":"Google Shape;134;p4","bbox":[302.4,86.4,189.12,393.6]}
+{"kind":"shape","id":"sh/epgfyhwj","slide":2,"name":"Google Shape;135;p4","bbox":[373.92,103.68,46.08,46.08]}
+{"kind":"textbox","id":"sh/1sretwvu","slide":2,"name":"Google Shape;136;p4","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[373.92,103.68,46.08,46.08]}
+{"kind":"textbox","id":"sh/0rix0re9","slide":2,"name":"Google Shape;137;p4","text":"EXACT","textPreview":"EXACT","textChars":5,"textLines":1,"bbox":[312,163.2,169.92,78.72]}
+{"kind":"textbox","id":"sh/rmpwn2ds","slide":2,"name":"Google Shape;138;p4","text":"структура","textPreview":"структура","textChars":9,"textLines":1,"bbox":[312,243.84,169.92,28.8]}
+{"kind":"shape","id":"sh/etc72x4f","slide":2,"name":"Google Shape;139;p4","bbox":[321.6,280.32,150.72,0]}
+{"kind":"textbox","id":"sh/6t0jy5sr","slide":2,"name":"Google Shape;140;p4","text":"поля, вкладеність, типи й довжини масивів перевіряє comparator","textPreview":"поля, вкладеність, типи й довжини масивів перевіряє comparator","textChars":62,"textLines":1,"bbox":[313.92,289.92,166.08,158.4]}
+{"kind":"shape","id":"sh/ru90ratc","slide":2,"name":"Google Shape;141;p4","bbox":[511.68,86.4,189.12,393.6]}
+{"kind":"shape","id":"sh/svi10fax","slide":2,"name":"Google Shape;142;p4","bbox":[583.2,103.68,46.08,46.08]}
+{"kind":"textbox","id":"sh/twbitkri","slide":2,"name":"Google Shape;143;p4","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[583.2,103.68,46.08,46.08]}
+{"kind":"textbox","id":"sh/i50zu5sv","slide":2,"name":"Google Shape;144;p4","text":"0","textPreview":"0","textChars":1,"textLines":1,"bbox":[521.28,163.2,169.92,78.72]}
+{"kind":"textbox","id":"sh/j690nqtg","slide":2,"name":"Google Shape;145;p4","text":"обов’язкових API-ключів","textPreview":"обов’язкових API-ключів","textChars":23,"textLines":1,"bbox":[521.28,243.84,169.92,28.8]}
+{"kind":"shape","id":"sh/321o3y5s","slide":2,"name":"Google Shape;146;p4","bbox":[530.88,280.32,150.72,0]}
+{"kind":"textbox","id":"sh/5srip0b6","slide":2,"name":"Google Shape;147;p4","text":"локальний аналіз і генерація працюють за замовчуванням","textPreview":"локальний аналіз і генерація працюють за замовчуванням","textChars":54,"textLines":1,"bbox":[523.2,289.92,166.08,158.4]}
+{"kind":"shape","id":"sh/a1gzqlsj","slide":2,"name":"Google Shape;148;p4","bbox":[720.96,86.4,189.12,393.6]}
+{"kind":"shape","id":"sh/v2p0jqt4","slide":2,"name":"Google Shape;149;p4","bbox":[792.48,103.68,46.08,46.08]}
+{"kind":"textbox","id":"sh/dwfmpobm","slide":2,"name":"Google Shape;150;p4","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[792.48,103.68,46.08,46.08]}
+{"kind":"textbox","id":"sh/cv6lwjuh","slide":2,"name":"Google Shape;151;p4","text":"7/7","textPreview":"7/7","textChars":3,"textLines":1,"bbox":[730.56,163.2,169.92,78.72]}
+{"kind":"textbox","id":"sh/budknetw","slide":2,"name":"Google Shape;152;p4","text":"backend-тестів","textPreview":"backend-тестів","textChars":14,"textLines":1,"bbox":[730.56,243.84,169.92,28.8]}
+{"kind":"shape","id":"sh/fihwbm9o","slide":2,"name":"Google Shape;153;p4","bbox":[740.16,280.32,150.72,0]}
+{"kind":"textbox","id":"sh/psv2lovq","slide":2,"name":"Google Shape;154;p4","text":"0 failures; frontend lint і production build також пройдено","textPreview":"0 failures; frontend lint і production build також пройдено","textChars":59,"textLines":1,"bbox":[732.48,289.92,166.08,158.4]}
+{"kind":"notes","id":"nt/hwbqtkby","slide":2,"text":""}
+{"kind":"slide","id":"sl/ofy9wn61","slide":3,"title":"JSON MOCK GENERATOR","textShapes":13}
+{"kind":"shape","id":"sh/pwn2hs3m","slide":3,"name":"Google Shape;160;p5","bbox":[0,59.52,292.8,480.48]}
+{"kind":"shape","id":"sh/gjmpkz61","slide":3,"name":"Google Shape;161;p5","bbox":[292.8,59.52,0,480.48]}
+{"kind":"textbox","id":"sh/3al0filg","slide":3,"name":"Google Shape;162;p5","text":"JSON MOCK GENERATOR","textPreview":"JSON MOCK GENERATOR","textChars":19,"textLines":1,"bbox":[19.2,76.8,254.4,24]}
+{"kind":"textbox","id":"sh/29cjmdkb","slide":3,"name":"Google Shape;163;p5","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[19.2,103.68,254.4,86.4]}
+{"kind":"shape","id":"sh/wzi5obmh","slide":3,"name":"Google Shape;164;p5","bbox":[19.2,198.72,254.4,0]}
+{"kind":"textbox","id":"sh/g7u1kn25","slide":3,"name":"Google Shape;165;p5","text":"Проблема контракту","textPreview":"Проблема контракту","textChars":18,"textLines":1,"bbox":[19.2,211.2,254.4,62.4]}
+{"kind":"textbox","id":"sh/f6l0bilk","slide":3,"name":"Google Shape;166;p5","text":"Mock-дані часто готують вручну або генераторами, що змінюють поля, типи чи вкладеність.\n\nНаслідок — зламані тести, ручні виправлення та ризик використання реальних даних у non-production.","textPreview":"Mock-дані часто готують вручну або генераторами, що змінюють поля, типи чи вкладеність. |  | Наслідок — зламані тести, ручні виправлення ...","textChars":187,"textLines":3,"bbox":[19.2,282.24,254.4,249.6]}
+{"kind":"textbox","id":"sh/u5cjid4z","slide":3,"name":"Google Shape;167;p5","text":"Mock-дані мають зберігати JSON-контракт","textPreview":"Mock-дані мають зберігати JSON-контракт","textChars":39,"textLines":1,"bbox":[24,3.84,912,55.68]}
+{"kind":"shape","id":"sh/kn25svmt","slide":3,"name":"Google Shape;168;p5","bbox":[0,59.52,960,0]}
+{"kind":"textbox","id":"sh/03e1w729","slide":3,"name":"Google Shape;169;p5","text":"КОНТЕКСТ  →","textPreview":"КОНТЕКСТ  →","textChars":11,"textLines":1,"bbox":[302.4,64.32,609.6,19.2]}
+{"kind":"shape","id":"sh/yl0nql4n","slide":3,"name":"Google Shape;170;p5","bbox":[302.4,86.4,609.6,0]}
+{"kind":"shape","id":"sh/jahgje1c","slide":3,"name":"Google Shape;171;p5","bbox":[302.4,86.4,609.6,115.2]}
+{"kind":"textbox","id":"sh/kbqhcjix","slide":3,"name":"Google Shape;172;p5","text":"1 MB","textPreview":"1 MB","textChars":4,"textLines":1,"bbox":[321.6,86.4,172.8,115.2]}
+{"kind":"shape","id":"sh/1s7m9wnu","slide":3,"name":"Google Shape;173;p5","bbox":[504,110.4,0,67.2]}
+{"kind":"textbox","id":"sh/alofm9kv","slide":3,"name":"Google Shape;174;p5","text":"максимальний JSON, який застосунок безпечно приймає","textPreview":"максимальний JSON, який застосунок безпечно приймає","textChars":51,"textLines":1,"bbox":[523.2,86.4,369.6,115.2]}
+{"kind":"shape","id":"sh/b6hgfu1g","slide":3,"name":"Google Shape;175;p5","bbox":[302.4,206.4,609.6,115.2]}
+{"kind":"textbox","id":"sh/w7qxoz2l","slide":3,"name":"Google Shape;176;p5","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[321.6,206.4,172.8,115.2]}
+{"kind":"shape","id":"sh/z6dwzaxk","slide":3,"name":"Google Shape;177;p5","bbox":[504,230.4,0,67.2]}
+{"kind":"textbox","id":"sh/uhszit0z","slide":3,"name":"Google Shape;178;p5","text":"чіткі API-операції: analyze та generate-mock","textPreview":"чіткі API-операції: analyze та generate-mock","textChars":44,"textLines":1,"bbox":[523.2,206.4,369.6,115.2]}
+{"kind":"shape","id":"sh/f21gry1k","slide":3,"name":"Google Shape;179;p5","bbox":[302.4,326.4,609.6,115.2]}
+{"kind":"textbox","id":"sh/3mx8fupc","slide":3,"name":"Google Shape;180;p5","text":"0","textPreview":"0","textChars":1,"textLines":1,"bbox":[321.6,326.4,172.8,115.2]}
+{"kind":"shape","id":"sh/bitwvax8","slide":3,"name":"Google Shape;181;p5","bbox":[504,350.4,0,67.2]}
+{"kind":"textbox","id":"sh/pofqh47i","slide":3,"name":"Google Shape;182;p5","text":"payload-ів у логах або базі даних","textPreview":"payload-ів у логах або базі даних","textChars":33,"textLines":1,"bbox":[523.2,326.4,369.6,115.2]}
+{"kind":"shape","id":"sh/4n6poz6x","slide":3,"name":"Google Shape;183;p5","bbox":[302.4,451.2,609.6,48]}
+{"kind":"shape","id":"sh/ra9g3qh4","slide":3,"name":"Google Shape;184;p5","bbox":[302.4,451.2,609.6,0]}
+{"kind":"textbox","id":"sh/uh47ipov","slide":3,"name":"Google Shape;185;p5","text":"Чому GenAI? Бізнес-семантика не завжди читається з типу. AI поглиблює описи й значення, а local-first режим зберігає доступність і приватність.","textPreview":"Чому GenAI? Бізнес-семантика не завжди читається з типу. AI поглиблює описи й значення, а local-first режим зберігає доступність і приват...","textChars":143,"textLines":1,"bbox":[316.8,453.12,580.8,44.16]}
+{"kind":"notes","id":"nt/ofy9wn61","slide":3,"text":""}
+{"kind":"slide","id":"sl/jyx0ra1s","slide":4,"title":"JSON MOCK GENERATOR","textShapes":28}
+{"kind":"shape","id":"sh/svmhofal","slide":4,"name":"Google Shape;191;p6","bbox":[0,59.52,292.8,480.48]}
+{"kind":"shape","id":"sh/d87ip8jm","slide":4,"name":"Google Shape;192;p6","bbox":[292.8,59.52,0,480.48]}
+{"kind":"textbox","id":"sh/6t4zm5cf","slide":4,"name":"Google Shape;193;p6","text":"JSON MOCK GENERATOR","textPreview":"JSON MOCK GENERATOR","textChars":19,"textLines":1,"bbox":[19.2,76.8,254.4,24]}
+{"kind":"textbox","id":"sh/58vyt0bu","slide":4,"name":"Google Shape;194;p6","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[19.2,103.68,254.4,86.4]}
+{"kind":"shape","id":"sh/q5gjedkb","slide":4,"name":"Google Shape;195;p6","bbox":[19.2,198.72,254.4,0]}
+{"kind":"textbox","id":"sh/j6dgrqto","slide":4,"name":"Google Shape;196;p6","text":"Прозорий scope","textPreview":"Прозорий scope","textChars":14,"textLines":1,"bbox":[19.2,211.2,254.4,62.4]}
+{"kind":"textbox","id":"sh/i5kzi5c3","slide":4,"name":"Google Shape;197;p6","text":"MVP закриває повний цикл: валідація → аналіз → prompt → генерація → структурна перевірка.\n\nФункції, що потребують production governance, винесені в наступні фази.","textPreview":"MVP закриває повний цикл: валідація → аналіз → prompt → генерація → структурна перевірка. |  | Функції, що потребують production governan...","textChars":162,"textLines":3,"bbox":[19.2,282.24,254.4,249.6]}
+{"kind":"textbox","id":"sh/h4byp0by","slide":4,"name":"Google Shape;198;p6","text":"Що працює — і що відкладено","textPreview":"Що працює — і що відкладено","textChars":27,"textLines":1,"bbox":[24,3.84,912,55.68]}
+{"kind":"shape","id":"sh/et0jidk7","slide":4,"name":"Google Shape;199;p6","bbox":[0,59.52,960,0]}
+{"kind":"textbox","id":"sh/p4bmhgve","slide":4,"name":"Google Shape;200;p6","text":"SCOPE  →","textPreview":"SCOPE  →","textChars":8,"textLines":1,"bbox":[302.4,64.32,609.6,19.2]}
+{"kind":"shape","id":"sh/ozi1o7i9","slide":4,"name":"Google Shape;201;p6","bbox":[302.4,86.4,609.6,0]}
+{"kind":"textbox","id":"sh/3it4f6d8","slide":4,"name":"Google Shape;202;p6","text":"У SCOPE — ДОСТАВЛЕНО","textPreview":"У SCOPE — ДОСТАВЛЕНО","textChars":20,"textLines":1,"bbox":[302.4,86.4,288,28.8]}
+{"kind":"shape","id":"sh/2hk36lc3","slide":4,"name":"Google Shape;203;p6","bbox":[302.4,132.48,28.8,28.8]}
+{"kind":"textbox","id":"sh/hgbmdgvi","slide":4,"name":"Google Shape;204;p6","text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[302.4,132.48,28.8,28.8]}
+{"kind":"textbox","id":"sh/gf2l4bux","slide":4,"name":"Google Shape;205;p6","text":"React UI: ввід JSON, аналіз, таблиця полів, копіювання результату","textPreview":"React UI: ввід JSON, аналіз, таблиця полів, копіювання результату","textChars":65,"textLines":1,"bbox":[340.8,122.88,261.12,48]}
+{"kind":"shape","id":"sh/fet4b6dc","slide":4,"name":"Google Shape;206;p6","bbox":[302.4,185.28,28.8,28.8]}
+{"kind":"textbox","id":"sh/ud0321cr","slide":4,"name":"Google Shape;207;p6","text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[302.4,185.28,28.8,28.8]}
+{"kind":"textbox","id":"sh/tcrm9wv6","slide":4,"name":"Google Shape;208;p6","text":"REST API: /analyze та /generate-mock","textPreview":"REST API: /analyze та /generate-mock","textChars":36,"textLines":1,"bbox":[340.8,175.68,261.12,48]}
+{"kind":"shape","id":"sh/sbil0rul","slide":4,"name":"Google Shape;209;p6","bbox":[302.4,238.08,28.8,28.8]}
+{"kind":"textbox","id":"sh/ihgjaxsj","slide":4,"name":"Google Shape;210;p6","text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[302.4,238.08,28.8,28.8]}
+{"kind":"textbox","id":"sh/jip0j2t4","slide":4,"name":"Google Shape;211;p6","text":"Локальна генерація з евристиками форматів і назв полів","textPreview":"Локальна генерація з евристиками форматів і назв полів","textChars":54,"textLines":1,"bbox":[340.8,228.48,261.12,48]}
+{"kind":"shape","id":"sh/kjy1c7ap","slide":4,"name":"Google Shape;212;p6","bbox":[302.4,290.88,28.8,28.8]}
+{"kind":"textbox","id":"sh/5k72lcba","slide":4,"name":"Google Shape;213;p6","text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[302.4,290.88,28.8,28.8]}
+{"kind":"textbox","id":"sh/atwj6xsn","slide":4,"name":"Google Shape;214;p6","text":"Опційний OpenAI через Spring AI","textPreview":"Опційний OpenAI через Spring AI","textChars":31,"textLines":1,"bbox":[340.8,281.28,261.12,48]}
+{"kind":"shape","id":"sh/ve50f2t8","slide":4,"name":"Google Shape;215;p6","bbox":[302.4,343.68,28.8,28.8]}
+{"kind":"textbox","id":"sh/wfy18nad","slide":4,"name":"Google Shape;216;p6","text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[302.4,343.68,28.8,28.8]}
+{"kind":"textbox","id":"sh/xg7ihsby","slide":4,"name":"Google Shape;217;p6","text":"Exact structure comparison і автоматичний fallback","textPreview":"Exact structure comparison і автоматичний fallback","textChars":50,"textLines":1,"bbox":[340.8,334.08,261.12,48]}
+{"kind":"shape","id":"sh/mpwj2dcb","slide":4,"name":"Google Shape;218;p6","bbox":[302.4,396.48,28.8,28.8]}
+{"kind":"textbox","id":"sh/nq50bitw","slide":4,"name":"Google Shape;219;p6","text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[302.4,396.48,28.8,28.8]}
+{"kind":"textbox","id":"sh/ri1onu5c","slide":4,"name":"Google Shape;220;p6","text":"Request ID, 1 MB limit, CORS та безпечні логи","textPreview":"Request ID, 1 MB limit, CORS та безпечні логи","textChars":45,"textLines":1,"bbox":[340.8,386.88,261.12,48]}
+{"kind":"shape","id":"sh/i9wf69wz","slide":4,"name":"Google Shape;221;p6","bbox":[611.52,86.4,0,441.6]}
+{"kind":"textbox","id":"sh/dkjqpkni","slide":4,"name":"Google Shape;222;p6","text":"ПОЗА SCOPE — НАСТУПНІ ФАЗИ","textPreview":"ПОЗА SCOPE — НАСТУПНІ ФАЗИ","textChars":26,"textLines":1,"bbox":[626.88,86.4,273.6,28.8]}
+{"kind":"shape","id":"sh/sjapwfmx","slide":4,"name":"Google Shape;223;p6","bbox":[626.88,122.88,273.6,76.8]}
+{"kind":"shape","id":"sh/fm18ru5o","slide":4,"name":"Google Shape;224;p6","bbox":[640.32,132.48,81.6,26.88]}
+{"kind":"textbox","id":"sh/els7yp43","slide":4,"name":"Google Shape;225;p6","text":"Фаза 2","textPreview":"Фаза 2","textChars":6,"textLines":1,"bbox":[640.32,132.48,81.6,26.88]}
+{"kind":"textbox","id":"sh/1ojqt4ne","slide":4,"name":"Google Shape;226;p6","text":"OIDC-авторизація та ролі","textPreview":"OIDC-авторизація та ролі","textChars":24,"textLines":1,"bbox":[640.32,165.12,247.68,28.8]}
+{"kind":"shape","id":"sh/0nap0zm9","slide":4,"name":"Google Shape;227;p6","bbox":[626.88,218.88,273.6,76.8]}
+{"kind":"shape","id":"sh/vqxofa54","slide":4,"name":"Google Shape;228;p6","bbox":[640.32,228.48,81.6,26.88]}
+{"kind":"textbox","id":"sh/upo7m5oz","slide":4,"name":"Google Shape;229;p6","text":"Фаза 2","textPreview":"Фаза 2","textChars":6,"textLines":1,"bbox":[640.32,228.48,81.6,26.88]}
+{"kind":"textbox","id":"sh/kvmlwbmh","slide":4,"name":"Google Shape;230;p6","text":"Зашифрована історія з retention і згодою","textPreview":"Зашифрована історія з retention і згодою","textChars":40,"textLines":1,"bbox":[640.32,261.12,247.68,28.8]}
+{"kind":"shape","id":"sh/lwvmpw32","slide":4,"name":"Google Shape;231;p6","bbox":[626.88,314.88,273.6,76.8]}
+{"kind":"shape","id":"sh/yt43u14r","slide":4,"name":"Google Shape;232;p6","bbox":[640.32,324.48,81.6,26.88]}
+{"kind":"textbox","id":"sh/jud4n6lw","slide":4,"name":"Google Shape;233;p6","text":"Фаза 2","textPreview":"Фаза 2","textChars":6,"textLines":1,"bbox":[640.32,324.48,81.6,26.88]}
+{"kind":"textbox","id":"sh/wr2lsrml","slide":4,"name":"Google Shape;234;p6","text":"Provider abstraction + локальна LLM","textPreview":"Provider abstraction + локальна LLM","textChars":35,"textLines":1,"bbox":[640.32,357.12,247.68,28.8]}
+{"kind":"shape","id":"sh/xsvmlw36","slide":4,"name":"Google Shape;235;p6","bbox":[626.88,410.88,273.6,76.8]}
+{"kind":"shape","id":"sh/apk3qh4f","slide":4,"name":"Google Shape;236;p6","bbox":[640.32,420.48,81.6,26.88]}
+{"kind":"textbox","id":"sh/bqt4jml0","slide":4,"name":"Google Shape;237;p6","text":"Фаза 3","textPreview":"Фаза 3","textChars":6,"textLines":1,"bbox":[640.32,420.48,81.6,26.88]}
+{"kind":"textbox","id":"sh/gn654v2p","slide":4,"name":"Google Shape;238;p6","text":"JSON Schema import/export і LangGraph4j","textPreview":"JSON Schema import/export і LangGraph4j","textChars":39,"textLines":1,"bbox":[640.32,453.12,247.68,28.8]}
+{"kind":"notes","id":"nt/jyx0ra1s","slide":4,"text":""}
+{"kind":"slide","id":"sl/i107q5of","slide":5,"title":"JSON MOCK GENERATOR","textShapes":24}
+{"kind":"shape","id":"sh/p4bm5wry","slide":5,"name":"Google Shape;244;p7","bbox":[0,59.52,292.8,480.48]}
+{"kind":"shape","id":"sh/kfahknql","slide":5,"name":"Google Shape;245;p7","bbox":[292.8,59.52,0,480.48]}
+{"kind":"textbox","id":"sh/32t4369s","slide":5,"name":"Google Shape;246;p7","text":"JSON MOCK GENERATOR","textPreview":"JSON MOCK GENERATOR","textChars":19,"textLines":1,"bbox":[19.2,76.8,254.4,24]}
+{"kind":"textbox","id":"sh/21k3u187","slide":5,"name":"Google Shape;247;p7","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[19.2,103.68,254.4,86.4]}
+{"kind":"shape","id":"sh/1kzyh872","slide":5,"name":"Google Shape;248;p7","bbox":[19.2,198.72,254.4,0]}
+{"kind":"textbox","id":"sh/gzilsrq1","slide":5,"name":"Google Shape;249;p7","text":"Архітектура = гарантії","textPreview":"Архітектура = гарантії","textChars":22,"textLines":1,"bbox":[19.2,211.2,254.4,62.4]}
+{"kind":"textbox","id":"sh/6twrmtkn","slide":5,"name":"Google Shape;250;p7","text":"Стек обрано під три вимоги: швидкий UI, сувора робота з JSON і деградація без відмови.\n\nAI не є єдиною точкою відмови: система забезпечує локальний результат і за потреби збагачує його.","textPreview":"Стек обрано під три вимоги: швидкий UI, сувора робота з JSON і деградація без відмови. |  | AI не є єдиною точкою відмови: система забезп...","textChars":185,"textLines":3,"bbox":[19.2,282.24,254.4,249.6]}
+{"kind":"textbox","id":"sh/7u5sfy18","slide":5,"name":"Google Shape;251;p7","text":"Архітектура гарантує сумісність і fallback","textPreview":"Архітектура гарантує сумісність і fallback","textChars":42,"textLines":1,"bbox":[0,10.24,960,55.68]}
+{"kind":"shape","id":"sh/srmxkz65","slide":5,"name":"Google Shape;252;p7","bbox":[0,59.52,960,0]}
+{"kind":"textbox","id":"sh/tw7ah8je","slide":5,"name":"Google Shape;253;p7","text":"РІШЕННЯ  →","textPreview":"РІШЕННЯ  →","textChars":10,"textLines":1,"bbox":[302.4,64.32,609.6,19.2]}
+{"kind":"shape","id":"sh/etofm9ob","slide":5,"name":"Google Shape;254;p7","bbox":[302.4,86.4,609.6,0]}
+{"kind":"shape","id":"sh/j65sbylc","slide":5,"name":"Google Shape;255;p7","bbox":[302.4,86.4,340.8,86.4]}
+{"kind":"textbox","id":"sh/kre9kj2x","slide":5,"name":"Google Shape;256;p7","text":"Введення","textPreview":"Введення","textChars":8,"textLines":1,"bbox":[316.8,86.4,124.8,86.4]}
+{"kind":"shape","id":"sh/1wfyxon2","slide":5,"name":"Google Shape;257;p7","bbox":[451.2,103.68,0,51.84]}
+{"kind":"textbox","id":"sh/a1cre9kv","slide":5,"name":"Google Shape;258;p7","text":"JSON · правила генерації","textPreview":"JSON · правила генерації","textChars":24,"textLines":1,"bbox":[465.6,86.4,172.8,86.4]}
+{"kind":"textbox","id":"sh/v2ls7el0","slide":5,"name":"Google Shape;259;p7","text":"↓","textPreview":"↓","textChars":1,"textLines":1,"bbox":[451.2,175.68,48,17.28]}
+{"kind":"shape","id":"sh/z61ofa1s","slide":5,"name":"Google Shape;260;p7","bbox":[302.4,190.08,340.8,86.4]}
+{"kind":"textbox","id":"sh/e5s7m507","slide":5,"name":"Google Shape;261;p7","text":"Pipeline","textPreview":"Pipeline","textChars":8,"textLines":1,"bbox":[316.8,190.08,124.8,86.4]}
+{"kind":"shape","id":"sh/el0fqdwj","slide":5,"name":"Google Shape;262;p7","bbox":[451.2,207.36,0,51.84]}
+{"kind":"textbox","id":"sh/07apofid","slide":5,"name":"Google Shape;263;p7","text":"validate · schema · describe · prompt","textPreview":"validate · schema · describe · prompt","textChars":37,"textLines":1,"bbox":[465.6,190.08,172.8,86.4]}
+{"kind":"textbox","id":"sh/na18juh4","slide":5,"name":"Google Shape;264;p7","text":"↓","textPreview":"↓","textChars":1,"textLines":1,"bbox":[451.2,279.36,48,17.28]}
+{"kind":"shape","id":"sh/m9s7qp0j","slide":5,"name":"Google Shape;265;p7","bbox":[302.4,293.76,340.8,86.4]}
+{"kind":"textbox","id":"sh/9c3qlkza","slide":5,"name":"Google Shape;266;p7","text":"Генерація","textPreview":"Генерація","textChars":9,"textLines":1,"bbox":[316.8,293.76,124.8,86.4]}
+{"kind":"shape","id":"sh/nqtg3ix0","slide":5,"name":"Google Shape;267;p7","bbox":[451.2,311.04,0,51.84]}
+{"kind":"textbox","id":"sh/3eho7q1k","slide":5,"name":"Google Shape;268;p7","text":"OpenAI або local heuristics","textPreview":"OpenAI або local heuristics","textChars":27,"textLines":1,"bbox":[465.6,293.76,172.8,86.4]}
+{"kind":"textbox","id":"sh/2d87el0f","slide":5,"name":"Google Shape;269;p7","text":"↓","textPreview":"↓","textChars":1,"textLines":1,"bbox":[451.2,383.04,48,17.28]}
+{"kind":"shape","id":"sh/sjml8ryx","slide":5,"name":"Google Shape;270;p7","bbox":[302.4,397.44,340.8,86.4]}
+{"kind":"textbox","id":"sh/tkvmhwzi","slide":5,"name":"Google Shape;271;p7","text":"Контроль","textPreview":"Контроль","textChars":8,"textLines":1,"bbox":[316.8,397.44,124.8,86.4]}
+{"kind":"shape","id":"sh/tcfi1wfa","slide":5,"name":"Google Shape;272;p7","bbox":[451.2,414.72,0,51.84]}
+{"kind":"textbox","id":"sh/7id4fmhc","slide":5,"name":"Google Shape;273;p7","text":"exact structure validation · fallback","textPreview":"exact structure validation · fallback","textChars":37,"textLines":1,"bbox":[465.6,397.44,172.8,86.4]}
+{"kind":"textbox","id":"sh/kfml4ry1","slide":5,"name":"Google Shape;274;p7","text":"Чому такий стек?","textPreview":"Чому такий стек?","textChars":16,"textLines":1,"bbox":[662.4,86.4,240,33.6]}
+{"kind":"shape","id":"sh/5gvmdczm","slide":5,"name":"Google Shape;275;p7","bbox":[662.4,129.6,249.6,120]}
+{"kind":"textbox","id":"sh/id432hgv","slide":5,"name":"Google Shape;276;p7","text":"React + TypeScript","textPreview":"React + TypeScript","textChars":18,"textLines":1,"bbox":[676.8,139.2,220.8,30.72]}
+{"kind":"textbox","id":"sh/jed4bmhg","slide":5,"name":"Google Shape;277;p7","text":"Швидкий інтерактивний UI та статична типізація контрактів","textPreview":"Швидкий інтерактивний UI та статична типізація контрактів","textChars":57,"textLines":1,"bbox":[676.8,172.8,220.8,69.12]}
+{"kind":"shape","id":"sh/4b65gby5","slide":5,"name":"Google Shape;278;p7","bbox":[662.4,265.92,249.6,120]}
+{"kind":"textbox","id":"sh/pczmpgfq","slide":5,"name":"Google Shape;279;p7","text":"Spring Boot + Jackson","textPreview":"Spring Boot + Jackson","textChars":21,"textLines":1,"bbox":[676.8,275.52,220.8,30.72]}
+{"kind":"textbox","id":"sh/xcjips7a","slide":5,"name":"Google Shape;280;p7","text":"REST, Bean Validation і надійна робота з JSON-деревом","textPreview":"REST, Bean Validation і надійна робота з JSON-деревом","textChars":53,"textLines":1,"bbox":[676.8,309.12,220.8,69.12]}
+{"kind":"shape","id":"sh/crahgnqp","slide":5,"name":"Google Shape;281;p7","bbox":[662.4,402.24,249.6,120]}
+{"kind":"textbox","id":"sh/bqh0nip4","slide":5,"name":"Google Shape;282;p7","text":"Spring AI — optional","textPreview":"Spring AI — optional","textChars":20,"textLines":1,"bbox":[676.8,411.84,220.8,30.72]}
+{"kind":"textbox","id":"sh/ap8zed8j","slide":5,"name":"Google Shape;283;p7","text":"AI додає семантику; режим none не блокує продукт","textPreview":"AI додає семантику; режим none не блокує продукт","textChars":48,"textLines":1,"bbox":[676.8,445.44,220.8,69.12]}
+{"kind":"notes","id":"nt/i107q5of","slide":5,"text":""}
+{"kind":"slide","id":"sl/x8f69ofe","slide":6,"title":"JSON MOCK GENERATOR","textShapes":22}
+{"kind":"shape","id":"sh/36x4budo","slide":6,"name":"Google Shape;289;p8","bbox":[0,59.52,292.8,480.48]}
+{"kind":"shape","id":"sh/uxsfelkn","slide":6,"name":"Google Shape;290;p8","bbox":[292.8,59.52,0,480.48]}
+{"kind":"textbox","id":"sh/4behorix","slide":6,"name":"Google Shape;291;p8","text":"JSON MOCK GENERATOR","textPreview":"JSON MOCK GENERATOR","textChars":19,"textLines":1,"bbox":[19.2,76.8,254.4,24]}
+{"kind":"textbox","id":"sh/ja5gvm1c","slide":6,"name":"Google Shape;292;p8","text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[19.2,103.68,254.4,86.4]}
+{"kind":"shape","id":"sh/hkjep03y","slide":6,"name":"Google Shape;293;p8","bbox":[19.2,198.72,254.4,0]}
+{"kind":"textbox","id":"sh/d0ny1wje","slide":6,"name":"Google Shape;294;p8","text":"Сценарій > feature","textPreview":"Сценарій > feature","textChars":18,"textLines":1,"bbox":[19.2,211.2,254.4,62.4]}
+{"kind":"textbox","id":"sh/szehsrit","slide":6,"name":"Google Shape;295;p8","text":"Користувач приносить реальний контракт даних, але не повинен поширювати production values.\n\nСистема пояснює поля, формує правила й повертає інший JSON, сумісний зі споживачем.","textPreview":"Користувач приносить реальний контракт даних, але не повинен поширювати production values. |  | Система пояснює поля, формує правила й по...","textChars":175,"textLines":3,"bbox":[19.2,282.24,254.4,249.6]}
+{"kind":"textbox","id":"sh/re5gzm18","slide":6,"name":"Google Shape;296;p8","text":"Сценарій: fixture для frontend і QA","textPreview":"Сценарій: fixture для frontend і QA","textChars":35,"textLines":1,"bbox":[24,3.84,912,55.68]}
+{"kind":"shape","id":"sh/twjelg32","slide":6,"name":"Google Shape;297;p8","bbox":[0,59.52,960,0]}
+{"kind":"textbox","id":"sh/943ypcja","slide":6,"name":"Google Shape;298;p8","text":"END-TO-END  →","textPreview":"END-TO-END  →","textChars":13,"textLines":1,"bbox":[302.4,64.32,609.6,19.2]}
+{"kind":"shape","id":"sh/jqhwf6l0","slide":6,"name":"Google Shape;299;p8","bbox":[302.4,86.4,609.6,0]}
+{"kind":"shape","id":"sh/nudcn21s","slide":6,"name":"Google Shape;300;p8","bbox":[302.4,86.4,138,355.2]}
+{"kind":"shape","id":"sh/m94bex07","slide":6,"name":"Google Shape;301;p8","bbox":[349.8,100.8,43.2,43.2]}
+{"kind":"textbox","id":"sh/9wvupcji","slide":6,"name":"Google Shape;302;p8","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[349.8,100.8,43.2,43.2]}
+{"kind":"textbox","id":"sh/8vmtg7id","slide":6,"name":"Google Shape;303;p8","text":"Input","textPreview":"Input","textChars":5,"textLines":1,"bbox":[312,155.52,118.8,33.6]}
+{"kind":"shape","id":"sh/nehsn2pk","slide":6,"name":"Google Shape;304;p8","bbox":[316.8,193.92,109.2,0]}
+{"kind":"textbox","id":"sh/axobih03","slide":6,"name":"Google Shape;305;p8","text":"Клієнтський JSON\nдо 1 MB","textPreview":"Клієнтський JSON | до 1 MB","textChars":24,"textLines":2,"bbox":[312,203.52,118.8,220.8]}
+{"kind":"textbox","id":"sh/x0futcju","slide":6,"name":"Google Shape;306;p8","text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[442.32,244.8,17.28,33.6]}
+{"kind":"shape","id":"sh/wz6tkri9","slide":6,"name":"Google Shape;307;p8","bbox":[459.6,86.4,138,355.2]}
+{"kind":"shape","id":"sh/r2tcfi1k","slide":6,"name":"Google Shape;308;p8","bbox":[507,100.8,43.2,43.2]}
+{"kind":"textbox","id":"sh/q1kb6d0z","slide":6,"name":"Google Shape;309;p8","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[507,100.8,43.2,43.2]}
+{"kind":"textbox","id":"sh/g7i9gjyx","slide":6,"name":"Google Shape;310;p8","text":"Аналіз","textPreview":"Аналіз","textChars":6,"textLines":1,"bbox":[469.2,155.52,118.8,33.6]}
+{"kind":"shape","id":"sh/5wvqdon6","slide":6,"name":"Google Shape;311;p8","bbox":[474,193.92,109.2,0]}
+{"kind":"textbox","id":"sh/u5gre9gr","slide":6,"name":"Google Shape;312;p8","text":"Типи, формати, описи, generation prompt","textPreview":"Типи, формати, описи, generation prompt","textChars":39,"textLines":1,"bbox":[469.2,203.52,118.8,220.8]}
+{"kind":"textbox","id":"sh/f6987ehc","slide":6,"name":"Google Shape;313;p8","text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[599.52,244.8,17.28,33.6]}
+{"kind":"shape","id":"sh/sjy9cjyl","slide":6,"name":"Google Shape;314;p8","bbox":[616.8,86.4,138,355.2]}
+{"kind":"shape","id":"sh/t47q5oz6","slide":6,"name":"Google Shape;315;p8","bbox":[664.2,100.8,43.2,43.2]}
+{"kind":"textbox","id":"sh/6hgra9gf","slide":6,"name":"Google Shape;316;p8","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[664.2,100.8,43.2,43.2]}
+{"kind":"textbox","id":"sh/7ip83eh0","slide":6,"name":"Google Shape;317;p8","text":"Генерація","textPreview":"Генерація","textChars":9,"textLines":1,"bbox":[626.4,155.52,118.8,33.6]}
+{"kind":"shape","id":"sh/8n2pczmd","slide":6,"name":"Google Shape;318;p8","bbox":[631.2,193.92,109.2,0]}
+{"kind":"textbox","id":"sh/d0bah8za","slide":6,"name":"Google Shape;319;p8","text":"AI або локальні безпечні значення","textPreview":"AI або локальні безпечні значення","textChars":33,"textLines":1,"bbox":[626.4,203.52,118.8,220.8]}
+{"kind":"textbox","id":"sh/1knil4ni","slide":6,"name":"Google Shape;320;p8","text":"→","textPreview":"→","textChars":1,"textLines":1,"bbox":[756.72,244.8,17.28,33.6]}
+{"kind":"shape","id":"sh/0jehczmx","slide":6,"name":"Google Shape;321;p8","bbox":[774,86.4,138,355.2]}
+{"kind":"shape","id":"sh/zi50je5c","slide":6,"name":"Google Shape;322;p8","bbox":[821.4,100.8,43.2,43.2]}
+{"kind":"textbox","id":"sh/ehwza94r","slide":6,"name":"Google Shape;323;p8","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[821.4,100.8,43.2,43.2]}
+{"kind":"textbox","id":"sh/dgnih4n6","slide":6,"name":"Google Shape;324;p8","text":"Результат","textPreview":"Результат","textChars":9,"textLines":1,"bbox":[783.6,155.52,118.8,33.6]}
+{"kind":"shape","id":"sh/wbuxoba1","slide":6,"name":"Google Shape;325;p8","bbox":[788.4,193.92,109.2,0]}
+{"kind":"textbox","id":"sh/rel0fu5g","slide":6,"name":"Google Shape;326;p8","text":"Сумісний mock JSON або контрольований fallback","textPreview":"Сумісний mock JSON або контрольований fallback","textChars":46,"textLines":1,"bbox":[783.6,203.52,118.8,220.8]}
+{"kind":"shape","id":"sh/qdcz6p4v","slide":6,"name":"Google Shape;327;p8","bbox":[302.4,456,609.6,40.32]}
+{"kind":"textbox","id":"sh/ps3idkna","slide":6,"name":"Google Shape;328;p8","text":"Демо-потік: customer-order.json → аналіз полів → mock → звірка ідентичності структури.","textPreview":"Демо-потік: customer-order.json → аналіз полів → mock → звірка ідентичності структури.","textChars":86,"textLines":1,"bbox":[316.8,457.92,580.8,36.48]}
+{"kind":"notes","id":"nt/x8f69ofe","slide":6,"text":""}
+{"kind":"slide","id":"sl/gnmp4jqx","slide":7,"title":"JSON MOCK GENERATOR","textShapes":34}
+{"kind":"shape","id":"sh/gru9cbql","slide":7,"name":"Google Shape;334;p9","bbox":[0,59.52,292.8,480.48]}
+{"kind":"shape","id":"sh/25gjeh43","slide":7,"name":"Google Shape;335;p9","bbox":[292.8,59.52,0,480.48]}
+{"kind":"textbox","id":"sh/upsra18v","slide":7,"name":"Google Shape;336;p9","text":"JSON MOCK GENERATOR","textPreview":"JSON MOCK GENERATOR","textChars":19,"textLines":1,"bbox":[19.2,76.8,254.4,24]}
+{"kind":"textbox","id":"sh/fq18369g","slide":7,"name":"Google Shape;337;p9","text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[19.2,103.68,254.4,86.4]}
+{"kind":"shape","id":"sh/uhsfytkn","slide":7,"name":"Google Shape;338;p9","bbox":[19.2,198.72,254.4,0]}
+{"kind":"textbox","id":"sh/pw3q9gri","slide":7,"name":"Google Shape;339;p9","text":"Baseline без вигадок","textPreview":"Baseline без вигадок","textChars":20,"textLines":1,"bbox":[19.2,211.2,254.4,62.4]}
+{"kind":"textbox","id":"sh/psbi9cr6","slide":7,"name":"Google Shape;340;p9","text":"Проєкт ще не має production-пілота, тому бізнес-KPI не оголошуються як досягнуті.\n\nПоказуємо перевірені технічні критерії, а цілі пілота фіксуємо окремо.","textPreview":"Проєкт ще не має production-пілота, тому бізнес-KPI не оголошуються як досягнуті. |  | Показуємо перевірені технічні критерії, а цілі піл...","textChars":153,"textLines":3,"bbox":[19.2,282.24,254.4,249.6]}
+{"kind":"textbox","id":"sh/or2h07q1","slide":7,"name":"Google Shape;341;p9","text":"Результати проти критеріїв приймання","textPreview":"Результати проти критеріїв приймання","textChars":36,"textLines":1,"bbox":[0,3.84,960,55.69]}
+{"kind":"shape","id":"sh/ilcf2tkj","slide":7,"name":"Google Shape;342;p9","bbox":[0,59.52,960,0]}
+{"kind":"textbox","id":"sh/2pkzyx8v","slide":7,"name":"Google Shape;343;p9","text":"ПЕРЕВІРЕНО  →","textPreview":"ПЕРЕВІРЕНО  →","textChars":13,"textLines":1,"bbox":[302.4,64.32,609.6,19.2]}
+{"kind":"shape","id":"sh/47ux432p","slide":7,"name":"Google Shape;344;p9","bbox":[302.4,86.4,609.6,0]}
+{"kind":"textbox","id":"sh/gnihw7qp","slide":7,"name":"Google Shape;345;p9","text":"Критерій","textPreview":"Критерій","textChars":8,"textLines":1,"bbox":[302.4,86.4,240,31.68]}
+{"kind":"textbox","id":"sh/fm903294","slide":7,"name":"Google Shape;346;p9","text":"Ризик до","textPreview":"Ризик до","textChars":8,"textLines":1,"bbox":[566.4,86.4,129.6,31.68]}
+{"kind":"textbox","id":"sh/el0zax8j","slide":7,"name":"Google Shape;347;p9","text":"Ціль","textPreview":"Ціль","textChars":4,"textLines":1,"bbox":[710.4,86.4,129.6,31.68]}
+{"kind":"textbox","id":"sh/lkvihwre","slide":7,"name":"Google Shape;348;p9","text":"Підтверджено ✓","textPreview":"Підтверджено ✓","textChars":14,"textLines":1,"bbox":[830.4,86.4,148.8,31.68]}
+{"kind":"shape","id":"sh/zuxkvmxo","slide":7,"name":"Google Shape;349;p9","bbox":[302.4,120,609.6,0]}
+{"kind":"shape","id":"sh/ipgf2tob","slide":7,"name":"Google Shape;350;p9","bbox":[302.4,127.68,609.6,52.8]}
+{"kind":"textbox","id":"sh/jqpwbypw","slide":7,"name":"Google Shape;351;p9","text":"Структура JSON","textPreview":"Структура JSON","textChars":14,"textLines":1,"bbox":[307.2,127.68,235.2,52.8]}
+{"kind":"textbox","id":"sh/kryx436h","slide":7,"name":"Google Shape;352;p9","text":"дрейф полів","textPreview":"дрейф полів","textChars":11,"textLines":1,"bbox":[561.6,127.68,129.6,52.8]}
+{"kind":"textbox","id":"sh/5s7ed872","slide":7,"name":"Google Shape;353;p9","text":"точна","textPreview":"точна","textChars":5,"textLines":1,"bbox":[705.6,127.68,129.6,52.8]}
+{"kind":"shape","id":"sh/a1wfy9of","slide":7,"name":"Google Shape;354;p9","bbox":[844.8,138.24,107.52,31.68]}
+{"kind":"textbox","id":"sh/v25w7ep0","slide":7,"name":"Google Shape;355;p9","text":"comparator","textPreview":"comparator","textChars":10,"textLines":1,"bbox":[844.8,138.24,107.52,31.68]}
+{"kind":"shape","id":"sh/w3ex0j6l","slide":7,"name":"Google Shape;356;p9","bbox":[302.4,184.32,609.6,52.8]}
+{"kind":"textbox","id":"sh/xone9o76","slide":7,"name":"Google Shape;357;p9","text":"AI-доступність","textPreview":"AI-доступність","textChars":14,"textLines":1,"bbox":[307.2,184.32,235.2,52.8]}
+{"kind":"textbox","id":"sh/ex0fadoj","slide":7,"name":"Google Shape;358;p9","text":"provider down","textPreview":"provider down","textChars":13,"textLines":1,"bbox":[561.6,184.32,129.6,52.8]}
+{"kind":"textbox","id":"sh/fy9gjip4","slide":7,"name":"Google Shape;359;p9","text":"fallback","textPreview":"fallback","textChars":8,"textLines":1,"bbox":[705.6,184.32,129.6,52.8]}
+{"kind":"shape","id":"sh/b21cba5g","slide":7,"name":"Google Shape;360;p9","bbox":[844.8,194.88,107.52,31.68]}
+{"kind":"textbox","id":"sh/q1sb254b","slide":7,"name":"Google Shape;361;p9","text":"local mode","textPreview":"local mode","textChars":10,"textLines":1,"bbox":[844.8,194.88,107.52,31.68]}
+{"kind":"shape","id":"sh/d4judknm","slide":7,"name":"Google Shape;362;p9","bbox":[302.4,240.96,609.6,52.8]}
+{"kind":"textbox","id":"sh/c3at4fm1","slide":7,"name":"Google Shape;363;p9","text":"Backend-тести","textPreview":"Backend-тести","textChars":13,"textLines":1,"bbox":[307.2,240.96,235.2,52.8]}
+{"kind":"textbox","id":"sh/z6lcfa5s","slide":7,"name":"Google Shape;364;p9","text":"не перевірено","textPreview":"не перевірено","textChars":13,"textLines":1,"bbox":[561.6,240.96,129.6,52.8]}
+{"kind":"textbox","id":"sh/y5sb6p47","slide":7,"name":"Google Shape;365;p9","text":"усі pass","textPreview":"усі pass","textChars":8,"textLines":1,"bbox":[705.6,240.96,129.6,52.8]}
+{"kind":"shape","id":"sh/l83uhkny","slide":7,"name":"Google Shape;366;p9","bbox":[844.8,251.52,107.52,31.68]}
+{"kind":"textbox","id":"sh/07ud8fmd","slide":7,"name":"Google Shape;367;p9","text":"7 / 7","textPreview":"7 / 7","textChars":5,"textLines":1,"bbox":[844.8,251.52,107.52,31.68]}
+{"kind":"shape","id":"sh/nulcju5o","slide":7,"name":"Google Shape;368;p9","bbox":[302.4,297.6,609.6,52.8]}
+{"kind":"textbox","id":"sh/m9cvap43","slide":7,"name":"Google Shape;369;p9","text":"Frontend lint","textPreview":"Frontend lint","textChars":13,"textLines":1,"bbox":[307.2,297.6,235.2,52.8]}
+{"kind":"textbox","id":"sh/kzet0z2h","slide":7,"name":"Google Shape;370;p9","text":"не перевірено","textPreview":"не перевірено","textChars":13,"textLines":1,"bbox":[561.6,297.6,129.6,52.8]}
+{"kind":"textbox","id":"sh/50nut432","slide":7,"name":"Google Shape;371;p9","text":"0 errors","textPreview":"0 errors","textChars":8,"textLines":1,"bbox":[705.6,297.6,129.6,52.8]}
+{"kind":"shape","id":"sh/ixwbypkb","slide":7,"name":"Google Shape;372;p9","bbox":[844.8,308.16,107.52,31.68]}
+{"kind":"textbox","id":"sh/jy5srulw","slide":7,"name":"Google Shape;373;p9","text":"PASS","textPreview":"PASS","textChars":4,"textLines":1,"bbox":[844.8,308.16,107.52,31.68]}
+{"kind":"shape","id":"sh/wbutwf25","slide":7,"name":"Google Shape;374;p9","bbox":[302.4,354.24,609.6,52.8]}
+{"kind":"textbox","id":"sh/xw3apk3q","slide":7,"name":"Google Shape;375;p9","text":"Production build","textPreview":"Production build","textChars":16,"textLines":1,"bbox":[307.2,354.24,235.2,52.8]}
+{"kind":"textbox","id":"sh/a9cbupkf","slide":7,"name":"Google Shape;376;p9","text":"не перевірено","textPreview":"не перевірено","textChars":13,"textLines":1,"bbox":[561.6,354.24,129.6,52.8]}
+{"kind":"textbox","id":"sh/valsnul0","slide":7,"name":"Google Shape;377;p9","text":"успішний","textPreview":"успішний","textChars":8,"textLines":1,"bbox":[705.6,354.24,129.6,52.8]}
+{"kind":"shape","id":"sh/87utsf29","slide":7,"name":"Google Shape;378;p9","bbox":[844.8,364.8,107.52,31.68]}
+{"kind":"textbox","id":"sh/983alk3u","slide":7,"name":"Google Shape;379;p9","text":"PASS","textPreview":"PASS","textChars":4,"textLines":1,"bbox":[844.8,364.8,107.52,31.68]}
+{"kind":"shape","id":"sh/147i5c3i","slide":7,"name":"Google Shape;380;p9","bbox":[302.4,410.88,609.6,52.8]}
+{"kind":"textbox","id":"sh/03y1c7mx","slide":7,"name":"Google Shape;381;p9","text":"Payload у логах","textPreview":"Payload у логах","textChars":15,"textLines":1,"bbox":[307.2,410.88,235.2,52.8]}
+{"kind":"textbox","id":"sh/f25032lc","slide":7,"name":"Google Shape;382;p9","text":"витік даних","textPreview":"витік даних","textChars":11,"textLines":1,"bbox":[561.6,410.88,129.6,52.8]}
+{"kind":"textbox","id":"sh/e1wjax4r","slide":7,"name":"Google Shape;383;p9","text":"не логувати","textPreview":"не логувати","textChars":11,"textLines":1,"bbox":[705.6,410.88,129.6,52.8]}
+{"kind":"shape","id":"sh/p87i9c3e","slide":7,"name":"Google Shape;384;p9","bbox":[844.8,421.44,107.52,31.68]}
+{"kind":"textbox","id":"sh/o7y1g7mt","slide":7,"name":"Google Shape;385;p9","text":"лише sizes + ID","textPreview":"лише sizes + ID","textChars":15,"textLines":1,"bbox":[844.8,421.44,107.52,31.68]}
+{"kind":"notes","id":"nt/gnmp4jqx","slide":7,"text":""}
+{"kind":"slide","id":"sl/fu1gfa1s","slide":8,"title":"JSON MOCK GENERATOR","textShapes":22}
+{"kind":"shape","id":"sh/6tg36psn","slide":8,"name":"Google Shape;391;p10","bbox":[0,59.52,292.8,480.48]}
+{"kind":"shape","id":"sh/21wrihc7","slide":8,"name":"Google Shape;392;p10","bbox":[292.8,59.52,0,480.48]}
+{"kind":"textbox","id":"sh/svyl8zat","slide":8,"name":"Google Shape;393;p10","text":"JSON MOCK GENERATOR","textPreview":"JSON MOCK GENERATOR","textChars":19,"textLines":1,"bbox":[19.2,76.8,254.4,24]}
+{"kind":"textbox","id":"sh/fip43u9k","slide":8,"name":"Google Shape;394;p10","text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[19.2,103.68,254.4,86.4]}
+{"kind":"shape","id":"sh/6ls7qdsz","slide":8,"name":"Google Shape;395;p10","bbox":[19.2,198.72,254.4,0]}
+{"kind":"textbox","id":"sh/1krm54rq","slide":8,"name":"Google Shape;396;p10","text":"Вплив = гіпотеза","textPreview":"Вплив = гіпотеза","textChars":16,"textLines":1,"bbox":[19.2,211.2,254.4,62.4]}
+{"kind":"textbox","id":"sh/gjylcza5","slide":8,"name":"Google Shape;397;p10","text":"Без пілотних вимірювань не заявляємо ROI або зекономлені години.\n\nЦінність формулюємо як перевірні гіпотези й одразу визначаємо, що вимірювати.","textPreview":"Без пілотних вимірювань не заявляємо ROI або зекономлені години. |  | Цінність формулюємо як перевірні гіпотези й одразу визначаємо, що в...","textChars":143,"textLines":3,"bbox":[19.2,282.24,254.4,249.6]}
+{"kind":"textbox","id":"sh/nm947e9g","slide":8,"name":"Google Shape;398;p10","text":"Вплив треба довести пілотом","textPreview":"Вплив треба довести пілотом","textChars":27,"textLines":1,"bbox":[24,3.84,912,55.68]}
+{"kind":"shape","id":"sh/ihs7mts3","slide":8,"name":"Google Shape;399;p10","bbox":[0,59.52,960,0]}
+{"kind":"textbox","id":"sh/z6dw3qls","slide":8,"name":"Google Shape;400;p10","text":"ГІПОТЕЗИ ПІЛОТА  →","textPreview":"ГІПОТЕЗИ ПІЛОТА  →","textChars":18,"textLines":1,"bbox":[302.4,64.32,609.6,19.2]}
+{"kind":"shape","id":"sh/4japo3at","slide":8,"name":"Google Shape;401;p10","bbox":[302.4,86.4,609.6,0]}
+{"kind":"shape","id":"sh/18ve503y","slide":8,"name":"Google Shape;402;p10","bbox":[302.4,86.4,294.24,126.72]}
+{"kind":"textbox","id":"sh/07mdwvmd","slide":8,"name":"Google Shape;403;p10","text":"ЧАС↓","textPreview":"ЧАС↓","textChars":4,"textLines":1,"bbox":[313.92,92.16,271.2,65.28]}
+{"kind":"shape","id":"sh/vehoby9c","slide":8,"name":"Google Shape;404;p10","bbox":[321.6,161.28,255.84,0]}
+{"kind":"textbox","id":"sh/m94vy54j","slide":8,"name":"Google Shape;405;p10","text":"Підготовка fixtures","textPreview":"Підготовка fixtures","textChars":19,"textLines":1,"bbox":[313.92,168.96,271.2,26.88]}
+{"kind":"textbox","id":"sh/9cfe903a","slide":8,"name":"Google Shape;406;p10","text":"міряти: хвилини на один JSON","textPreview":"міряти: хвилини на один JSON","textChars":28,"textLines":1,"bbox":[313.92,195.84,271.2,15.36]}
+{"kind":"shape","id":"sh/obmd0fmp","slide":8,"name":"Google Shape;407;p10","bbox":[617.76,86.4,294.24,126.72]}
+{"kind":"textbox","id":"sh/3etcv6lk","slide":8,"name":"Google Shape;408;p10","text":"БАГИ↓","textPreview":"БАГИ↓","textChars":5,"textLines":1,"bbox":[629.28,92.16,271.2,65.28]}
+{"kind":"shape","id":"sh/z2h4judw","slide":8,"name":"Google Shape;409;p10","bbox":[636.96,161.28,255.84,0]}
+{"kind":"textbox","id":"sh/sjytw72x","slide":8,"name":"Google Shape;410;p10","text":"Зламаний контракт","textPreview":"Зламаний контракт","textChars":17,"textLines":1,"bbox":[629.28,168.96,271.2,26.88]}
+{"kind":"textbox","id":"sh/tk7a5cji","slide":8,"name":"Google Shape;411;p10","text":"міряти: mismatches на 100 генерацій","textPreview":"міряти: mismatches на 100 генерацій","textChars":35,"textLines":1,"bbox":[629.28,195.84,271.2,15.36]}
+{"kind":"shape","id":"sh/6hgbuxk7","slide":8,"name":"Google Shape;412;p10","bbox":[302.4,230.4,294.24,126.72]}
+{"kind":"textbox","id":"sh/7ips321c","slide":8,"name":"Google Shape;413;p10","text":"PII↓","textPreview":"PII↓","textChars":4,"textLines":1,"bbox":[313.92,236.16,271.2,65.28]}
+{"kind":"shape","id":"sh/qd83m5wf","slide":8,"name":"Google Shape;414;p10","bbox":[321.6,305.28,255.84,0]}
+{"kind":"textbox","id":"sh/5w7a1sjm","slide":8,"name":"Google Shape;415;p10","text":"Реальні дані в тестах","textPreview":"Реальні дані в тестах","textChars":21,"textLines":1,"bbox":[313.92,312.96,271.2,26.88]}
+{"kind":"textbox","id":"sh/itwrqxkv","slide":8,"name":"Google Shape;416;p10","text":"міряти: PII findings у fixtures","textPreview":"міряти: PII findings у fixtures","textChars":31,"textLines":1,"bbox":[313.92,339.84,271.2,15.36]}
+{"kind":"shape","id":"sh/jupsz2lg","slide":8,"name":"Google Shape;417;p10","bbox":[617.76,230.4,294.24,126.72]}
+{"kind":"textbox","id":"sh/4rit4r25","slide":8,"name":"Google Shape;418;p10","text":"FLOW↑","textPreview":"FLOW↑","textChars":5,"textLines":1,"bbox":[629.28,236.16,271.2,65.28]}
+{"kind":"shape","id":"sh/4vmt4rqx","slide":8,"name":"Google Shape;419;p10","bbox":[636.96,305.28,255.84,0]}
+{"kind":"textbox","id":"sh/d87ahwbu","slide":8,"name":"Google Shape;420;p10","text":"Frontend і QA","textPreview":"Frontend і QA","textChars":13,"textLines":1,"bbox":[629.28,312.96,271.2,26.88]}
+{"kind":"textbox","id":"sh/c7etoru9","slide":8,"name":"Google Shape;421;p10","text":"міряти: fixtures за спринт","textPreview":"міряти: fixtures за спринт","textChars":26,"textLines":1,"bbox":[629.28,339.84,271.2,15.36]}
+{"kind":"textbox","id":"sh/b65sfmto","slide":8,"name":"Google Shape;422;p10","text":"Нефінансові переваги:","textPreview":"Нефінансові переваги:","textChars":21,"textLines":1,"bbox":[302.4,374.4,211.2,26.88]}
+{"kind":"textbox","id":"sh/q5wbmhcj","slide":8,"name":"Google Shape;423;p10","text":"▸ Єдиний повторюваний workflow замість ручних скриптів","textPreview":"▸ Єдиний повторюваний workflow замість ручних скриптів","textChars":54,"textLines":1,"bbox":[302.4,407.04,609.6,36.48]}
+{"kind":"textbox","id":"sh/p4nadcby","slide":8,"name":"Google Shape;424;p10","text":"▸ Local-first режим зменшує залежність від зовнішнього провайдера","textPreview":"▸ Local-first режим зменшує залежність від зовнішнього провайдера","textChars":65,"textLines":1,"bbox":[302.4,445.44,609.6,36.48]}
+{"kind":"textbox","id":"sh/o3e9k7ud","slide":8,"name":"Google Shape;425;p10","text":"Статус: усі чотири твердження — гіпотези. Масштабування вирішується після пілота й baseline.","textPreview":"Статус: усі чотири твердження — гіпотези. Масштабування вирішується після пілота й baseline.","textChars":92,"textLines":1,"bbox":[302.4,493.44,609.6,28.8]}
+{"kind":"notes","id":"nt/fu1gfa1s","slide":8,"text":""}
+{"kind":"slide","id":"sl/udsvah03","slide":9,"title":"JSON MOCK GENERATOR","textShapes":36}
+{"kind":"shape","id":"sh/3uxsre14","slide":9,"name":"Google Shape;431;p11","bbox":[0,59.52,292.8,480.48]}
+{"kind":"shape","id":"sh/2pcji50n","slide":9,"name":"Google Shape;432;p11","bbox":[292.8,59.52,0,480.48]}
+{"kind":"textbox","id":"sh/pwfatoju","slide":9,"name":"Google Shape;433;p11","text":"JSON MOCK GENERATOR","textPreview":"JSON MOCK GENERATOR","textChars":19,"textLines":1,"bbox":[19.2,76.8,254.4,24]}
+{"kind":"textbox","id":"sh/qxob290f","slide":9,"name":"Google Shape;434;p11","text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[19.2,103.68,254.4,86.4]}
+{"kind":"shape","id":"sh/69szq1gf","slide":9,"name":"Google Shape;435;p11","bbox":[19.2,198.72,254.4,0]}
+{"kind":"textbox","id":"sh/cz6t4jil","slide":9,"name":"Google Shape;436;p11","text":"Методологія = довіра","textPreview":"Методологія = довіра","textChars":20,"textLines":1,"bbox":[19.2,211.2,254.4,62.4]}
+{"kind":"textbox","id":"sh/d0zaxoj6","slide":9,"name":"Google Shape;437;p11","text":"Якість підтверджується не демо, а відтворюваними checks.\n\nНа 12.07.2026 виконано backend tests, frontend lint і production build; для AI-якості потрібен окремий eval set.","textPreview":"Якість підтверджується не демо, а відтворюваними checks. |  | На 12.07.2026 виконано backend tests, frontend lint і production build; для...","textChars":170,"textLines":3,"bbox":[19.2,282.24,254.4,249.6]}
+{"kind":"textbox","id":"sh/61krqp0b","slide":9,"name":"Google Shape;438;p11","text":"Якість підтверджують відтворювані checks","textPreview":"Якість підтверджують відтворювані checks","textChars":40,"textLines":1,"bbox":[24,3.84,912,55.68]}
+{"kind":"shape","id":"sh/exszu1gb","slide":9,"name":"Google Shape;439;p11","bbox":[0,59.52,960,0]}
+{"kind":"textbox","id":"sh/nmlg7mp8","slide":9,"name":"Google Shape;440;p11","text":"EVAL  →","textPreview":"EVAL  →","textChars":7,"textLines":1,"bbox":[302.4,64.32,609.6,19.2]}
+{"kind":"shape","id":"sh/w3qhkryx","slide":9,"name":"Google Shape;441;p11","bbox":[302.4,86.4,609.6,0]}
+{"kind":"textbox","id":"sh/9o3y9w7e","slide":9,"name":"Google Shape;442;p11","text":"Перевірка","textPreview":"Перевірка","textChars":9,"textLines":1,"bbox":[302.4,86.4,124.8,30.72]}
+{"kind":"textbox","id":"sh/onuh0r6t","slide":9,"name":"Google Shape;443;p11","text":"Результат","textPreview":"Результат","textChars":9,"textLines":1,"bbox":[434.88,86.4,86.4,30.72]}
+{"kind":"textbox","id":"sh/balgb6pk","slide":9,"name":"Google Shape;444;p11","text":"Інструмент","textPreview":"Інструмент","textChars":10,"textLines":1,"bbox":[530.88,86.4,103.68,30.72]}
+{"kind":"textbox","id":"sh/apcz21oz","slide":9,"name":"Google Shape;445;p11","text":"Що вимірює","textPreview":"Що вимірює","textChars":10,"textLines":1,"bbox":[644.16,86.4,261.12,30.72]}
+{"kind":"shape","id":"sh/1snex4fq","slide":9,"name":"Google Shape;446;p11","bbox":[302.4,120,609.6,0]}
+{"kind":"shape","id":"sh/wbuh4r65","slide":9,"name":"Google Shape;447;p11","bbox":[302.4,126.72,609.6,55.68]}
+{"kind":"textbox","id":"sh/je50f6pg","slide":9,"name":"Google Shape;448;p11","text":"API contract","textPreview":"API contract","textChars":12,"textLines":1,"bbox":[307.2,126.72,124.8,55.68]}
+{"kind":"shape","id":"sh/ydwz61ov","slide":9,"name":"Google Shape;449;p11","bbox":[439.68,140.16,59.52,28.8]}
+{"kind":"textbox","id":"sh/gjyxwbm9","slide":9,"name":"Google Shape;450;p11","text":"4 / 4","textPreview":"4 / 4","textChars":5,"textLines":1,"bbox":[439.68,140.16,59.52,28.8]}
+{"kind":"textbox","id":"sh/hk7ypgnu","slide":9,"name":"Google Shape;451;p11","text":"MockMvc","textPreview":"MockMvc","textChars":7,"textLines":1,"bbox":[530.88,126.72,103.68,55.68]}
+{"kind":"textbox","id":"sh/uhwfu143","slide":9,"name":"Google Shape;452;p11","text":"200/400, headers, responses","textPreview":"200/400, headers, responses","textChars":27,"textLines":1,"bbox":[644.16,126.72,256.32,55.68]}
+{"kind":"shape","id":"sh/fi5gn65o","slide":9,"name":"Google Shape;453;p11","bbox":[302.4,187.2,609.6,55.68]}
+{"kind":"textbox","id":"sh/sfexsbmd","slide":9,"name":"Google Shape;454;p11","text":"Structure comparator","textPreview":"Structure comparator","textChars":20,"textLines":1,"bbox":[307.2,187.2,124.8,55.68]}
+{"kind":"shape","id":"sh/tgnylwni","slide":9,"name":"Google Shape;455;p11","bbox":[439.68,200.64,59.52,28.8]}
+{"kind":"textbox","id":"sh/6dwfq147","slide":9,"name":"Google Shape;456;p11","text":"2 / 2","textPreview":"2 / 2","textChars":5,"textLines":1,"bbox":[439.68,200.64,59.52,28.8]}
+{"kind":"textbox","id":"sh/7e5gj65s","slide":9,"name":"Google Shape;457;p11","text":"JUnit","textPreview":"JUnit","textChars":5,"textLines":1,"bbox":[530.88,187.2,103.68,55.68]}
+{"kind":"textbox","id":"sh/krexorm1","slide":9,"name":"Google Shape;458;p11","text":"поля, типи, масиви","textPreview":"поля, типи, масиви","textChars":18,"textLines":1,"bbox":[644.16,187.2,256.32,55.68]}
+{"kind":"shape","id":"sh/lcnyhwnm","slide":9,"name":"Google Shape;459;p11","bbox":[302.4,247.68,609.6,55.68]}
+{"kind":"textbox","id":"sh/l8felsfa","slide":9,"name":"Google Shape;460;p11","text":"Schema extraction","textPreview":"Schema extraction","textChars":17,"textLines":1,"bbox":[307.2,247.68,124.8,55.68]}
+{"kind":"shape","id":"sh/07mdsnep","slide":9,"name":"Google Shape;461;p11","bbox":[439.68,261.12,59.52,28.8]}
+{"kind":"textbox","id":"sh/z6dwjixk","slide":9,"name":"Google Shape;462;p11","text":"1 / 1","textPreview":"1 / 1","textChars":5,"textLines":1,"bbox":[439.68,261.12,59.52,28.8]}
+{"kind":"textbox","id":"sh/y54vqdwz","slide":9,"name":"Google Shape;463;p11","text":"JUnit","textPreview":"JUnit","textChars":5,"textLines":1,"bbox":[530.88,247.68,103.68,55.68]}
+{"kind":"textbox","id":"sh/dkveh8fe","slide":9,"name":"Google Shape;464;p11","text":"paths, formats, rules","textPreview":"paths, formats, rules","textChars":21,"textLines":1,"bbox":[644.16,247.68,256.32,55.68]}
+{"kind":"shape","id":"sh/cjmdo3et","slide":9,"name":"Google Shape;465;p11","bbox":[302.4,308.16,609.6,55.68]}
+{"kind":"textbox","id":"sh/bidwfyx8","slide":9,"name":"Google Shape;466;p11","text":"Frontend lint","textPreview":"Frontend lint","textChars":13,"textLines":1,"bbox":[307.2,308.16,124.8,55.68]}
+{"kind":"shape","id":"sh/qh4vmtwn","slide":9,"name":"Google Shape;467;p11","bbox":[439.68,321.6,59.52,28.8]}
+{"kind":"textbox","id":"sh/xgzetcfi","slide":9,"name":"Google Shape;468;p11","text":"PASS","textPreview":"PASS","textChars":4,"textLines":1,"bbox":[439.68,321.6,59.52,28.8]}
+{"kind":"textbox","id":"sh/wfqx07ex","slide":9,"name":"Google Shape;469;p11","text":"ESLint","textPreview":"ESLint","textChars":6,"textLines":1,"bbox":[530.88,308.16,103.68,55.68]}
+{"kind":"textbox","id":"sh/el0bu9cf","slide":9,"name":"Google Shape;470;p11","text":"статичні помилки","textPreview":"статичні помилки","textChars":16,"textLines":1,"bbox":[644.16,308.16,256.32,55.68]}
+{"kind":"shape","id":"sh/fm9snud0","slide":9,"name":"Google Shape;471;p11","bbox":[302.4,368.64,609.6,55.68]}
+{"kind":"textbox","id":"sh/gnitwzul","slide":9,"name":"Google Shape;472;p11","text":"Production build","textPreview":"Production build","textChars":16,"textLines":1,"bbox":[307.2,368.64,124.8,55.68]}
+{"kind":"shape","id":"sh/1obap4v6","slide":9,"name":"Google Shape;473;p11","bbox":[439.68,382.08,59.52,28.8]}
+{"kind":"textbox","id":"sh/6h0bqpcj","slide":9,"name":"Google Shape;474;p11","text":"PASS","textPreview":"PASS","textChars":4,"textLines":1,"bbox":[439.68,382.08,59.52,28.8]}
+{"kind":"textbox","id":"sh/ri9sjud4","slide":9,"name":"Google Shape;475;p11","text":"tsc + Vite","textPreview":"tsc + Vite","textChars":10,"textLines":1,"bbox":[530.88,368.64,103.68,55.68]}
+{"kind":"textbox","id":"sh/sjitszup","slide":9,"name":"Google Shape;476;p11","text":"типи й bundling","textPreview":"типи й bundling","textChars":15,"textLines":1,"bbox":[644.16,368.64,256.32,55.68]}
+{"kind":"textbox","id":"sh/tkral4vu","slide":9,"name":"Google Shape;477;p11","text":"Покриття перевірками:","textPreview":"Покриття перевірками:","textChars":21,"textLines":1,"bbox":[302.4,440.64,153.6,26.88]}
+{"kind":"shape","id":"sh/qdkb2tcn","slide":9,"name":"Google Shape;478;p11","bbox":[302.4,475.2,112.7,38.4]}
+{"kind":"textbox","id":"sh/betcved8","slide":9,"name":"Google Shape;479;p11","text":"7 backend tests","textPreview":"7 backend tests","textChars":15,"textLines":1,"bbox":[302.4,475.2,112.7,38.4]}
+{"kind":"shape","id":"sh/zypkzu10","slide":9,"name":"Google Shape;480;p11","bbox":[426.62,475.2,112.7,38.4]}
+{"kind":"textbox","id":"sh/yxgjqp0f","slide":9,"name":"Google Shape;481;p11","text":"0 failures","textPreview":"0 failures","textChars":10,"textLines":1,"bbox":[426.62,475.2,112.7,38.4]}
+{"kind":"shape","id":"sh/lk7214j6","slide":9,"name":"Google Shape;482;p11","bbox":[550.85,475.2,112.7,38.4]}
+{"kind":"textbox","id":"sh/0zy1szil","slide":9,"name":"Google Shape;483;p11","text":"0 errors","textPreview":"0 errors","textChars":8,"textLines":1,"bbox":[550.85,475.2,112.7,38.4]}
+{"kind":"shape","id":"sh/bu5kva14","slide":9,"name":"Google Shape;484;p11","bbox":[675.07,475.2,112.7,38.4]}
+{"kind":"textbox","id":"sh/qtwjm50j","slide":9,"name":"Google Shape;485;p11","text":"frontend lint + build","textPreview":"frontend lint + build","textChars":21,"textLines":1,"bbox":[675.07,475.2,112.7,38.4]}
+{"kind":"shape","id":"sh/dwn2xkja","slide":9,"name":"Google Shape;486;p11","bbox":[799.3,475.2,112.7,38.4]}
+{"kind":"textbox","id":"sh/cve1ofip","slide":9,"name":"Google Shape;487;p11","text":"AI eval set — наступний gate","textPreview":"AI eval set — наступний gate","textChars":28,"textLines":1,"bbox":[799.3,475.2,112.7,38.4]}
+{"kind":"notes","id":"nt/udsvah03","slide":9,"text":""}
+{"kind":"slide","id":"sl/m90b6t0r","slide":10,"title":"JSON MOCK GENERATOR","textShapes":26}
+{"kind":"shape","id":"sh/je1cv6ls","slide":10,"name":"Google Shape;493;p12","bbox":[0,59.52,292.8,480.48]}
+{"kind":"shape","id":"sh/fy1of690","slide":10,"name":"Google Shape;494;p12","bbox":[292.8,59.52,0,480.48]}
+{"kind":"textbox","id":"sh/t43u103u","slide":10,"name":"Google Shape;495;p12","text":"JSON MOCK GENERATOR","textPreview":"JSON MOCK GENERATOR","textChars":19,"textLines":1,"bbox":[19.2,76.8,254.4,24]}
+{"kind":"textbox","id":"sh/6hsv6l4j","slide":10,"name":"Google Shape;496;p12","text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[19.2,103.68,254.4,86.4]}
+{"kind":"shape","id":"sh/2ls7alsr","slide":10,"name":"Google Shape;497;p12","bbox":[19.2,198.72,254.4,0]}
+{"kind":"textbox","id":"sh/8nqtwrm5","slide":10,"name":"Google Shape;498;p12","text":"Ризики відкрито","textPreview":"Ризики відкрито","textChars":15,"textLines":1,"bbox":[19.2,211.2,254.4,62.4]}
+{"kind":"textbox","id":"sh/98zupw3q","slide":10,"name":"Google Shape;499;p12","text":"Рішення безпечне в local-first сценарії, але AI-режим змінює модель ризику.\n\nКожне обмеження має митигацію або рішення до production.","textPreview":"Рішення безпечне в local-first сценарії, але AI-режим змінює модель ризику. |  | Кожне обмеження має митигацію або рішення до production.","textChars":133,"textLines":3,"bbox":[19.2,282.24,254.4,249.6]}
+{"kind":"textbox","id":"sh/6tcry9k7","slide":10,"name":"Google Shape;500;p12","text":"Ризики та митигації до production","textPreview":"Ризики та митигації до production","textChars":33,"textLines":1,"bbox":[0,3.84,936,55.68]}
+{"kind":"shape","id":"sh/qpc7elsn","slide":10,"name":"Google Shape;501;p12","bbox":[0,59.52,960,0]}
+{"kind":"textbox","id":"sh/sve90j2d","slide":10,"name":"Google Shape;502;p12","text":"RISK REGISTER  →","textPreview":"RISK REGISTER  →","textChars":16,"textLines":1,"bbox":[302.4,64.32,609.6,19.2]}
+{"kind":"shape","id":"sh/lw7itofm","slide":10,"name":"Google Shape;503;p12","bbox":[302.4,86.4,609.6,0]}
+{"kind":"shape","id":"sh/i5cru94b","slide":10,"name":"Google Shape;504;p12","bbox":[302.4,86.4,609.6,96]}
+{"kind":"shape","id":"sh/j6l83ulg","slide":10,"name":"Google Shape;505;p12","bbox":[313.92,97.92,96,26.88]}
+{"kind":"textbox","id":"sh/47u9wzm1","slide":10,"name":"Google Shape;506;p12","text":"Критичний","textPreview":"Критичний","textChars":9,"textLines":1,"bbox":[313.92,97.92,96,26.88]}
+{"kind":"textbox","id":"sh/583q543m","slide":10,"name":"Google Shape;507;p12","text":"PII у OpenAI-режимі","textPreview":"PII у OpenAI-режимі","textChars":19,"textLines":1,"bbox":[313.92,130.56,182.4,43.2]}
+{"kind":"shape","id":"sh/8zy143yd","slide":10,"name":"Google Shape;508;p12","bbox":[511.68,100.8,0,69.12]}
+{"kind":"textbox","id":"sh/v218zulk","slide":10,"name":"Google Shape;509;p12","text":"МИТИГАЦІЯ:","textPreview":"МИТИГАЦІЯ:","textChars":10,"textLines":1,"bbox":[525.12,96,105.6,24]}
+{"kind":"textbox","id":"sh/x8b2lwre","slide":10,"name":"Google Shape;510;p12","text":"Sanitize data + legal/security review перед увімкненням AI","textPreview":"Sanitize data + legal/security review перед увімкненням AI","textChars":58,"textLines":1,"bbox":[525.12,122.88,273.6,52.8]}
+{"kind":"shape","id":"sh/w72lsrqt","slide":10,"name":"Google Shape;511;p12","bbox":[796.8,115.2,110.4,28.8]}
+{"kind":"textbox","id":"sh/b69kjm98","slide":10,"name":"Google Shape;512;p12","text":"Потребує рішення","textPreview":"Потребує рішення","textChars":16,"textLines":1,"bbox":[796.8,115.2,110.4,28.8]}
+{"kind":"shape","id":"sh/a503qhsn","slide":10,"name":"Google Shape;513;p12","bbox":[302.4,193.92,609.6,96]}
+{"kind":"shape","id":"sh/94r2hcr2","slide":10,"name":"Google Shape;514;p12","bbox":[313.92,205.44,96,26.88]}
+{"kind":"textbox","id":"sh/o3ilo7ax","slide":10,"name":"Google Shape;515;p12","text":"Середній","textPreview":"Середній","textChars":8,"textLines":1,"bbox":[313.92,205.44,96,26.88]}
+{"kind":"textbox","id":"sh/n29kf29c","slide":10,"name":"Google Shape;516;p12","text":"Масиви з різними схемами","textPreview":"Масиви з різними схемами","textChars":24,"textLines":1,"bbox":[313.92,238.08,182.4,43.2]}
+{"kind":"shape","id":"sh/ovql8rmh","slide":10,"name":"Google Shape;517;p12","bbox":[511.68,208.32,0,69.12]}
+{"kind":"textbox","id":"sh/10r2dcr6","slide":10,"name":"Google Shape;518;p12","text":"МИТИГАЦІЯ:","textPreview":"МИТИГАЦІЯ:","textChars":10,"textLines":1,"bbox":[525.12,203.52,105.6,24]}
+{"kind":"textbox","id":"sh/0zylk7al","slide":10,"name":"Google Shape;519;p12","text":"Schema читає перший item; validator перевіряє кожен item і довжину","textPreview":"Schema читає перший item; validator перевіряє кожен item і довжину","textChars":66,"textLines":1,"bbox":[525.12,230.4,273.6,52.8]}
+{"kind":"shape","id":"sh/sj2l07ih","slide":10,"name":"Google Shape;520;p12","bbox":[796.8,222.72,110.4,28.8]}
+{"kind":"textbox","id":"sh/dkb2tcz2","slide":10,"name":"Google Shape;521;p12","text":"Контрольовано","textPreview":"Контрольовано","textChars":13,"textLines":1,"bbox":[796.8,222.72,110.4,28.8]}
+{"kind":"shape","id":"sh/6hk3yx0b","slide":10,"name":"Google Shape;522;p12","bbox":[302.4,301.44,609.6,96]}
+{"kind":"shape","id":"sh/ritkr2hw","slide":10,"name":"Google Shape;523;p12","bbox":[313.92,312.96,96,26.88]}
+{"kind":"textbox","id":"sh/4f2lwnil","slide":10,"name":"Google Shape;524;p12","text":"Середній","textPreview":"Середній","textChars":8,"textLines":1,"bbox":[313.92,312.96,96,26.88]}
+{"kind":"textbox","id":"sh/5gb2pszq","slide":10,"name":"Google Shape;525;p12","text":"Вузька бізнес-семантика","textPreview":"Вузька бізнес-семантика","textChars":23,"textLines":1,"bbox":[313.92,345.6,182.4,43.2]}
+{"kind":"shape","id":"sh/8vu54v61","slide":10,"name":"Google Shape;526;p12","bbox":[511.68,315.84,0,69.12]}
+{"kind":"textbox","id":"sh/jetkn2h0","slide":10,"name":"Google Shape;527;p12","text":"МИТИГАЦІЯ:","textPreview":"МИТИГАЦІЯ:","textChars":10,"textLines":1,"bbox":[525.12,311.04,105.6,24]}
+{"kind":"textbox","id":"sh/obml8rip","slide":10,"name":"Google Shape;528;p12","text":"AI enrichment або налаштовувані правила полів","textPreview":"AI enrichment або налаштовувані правила полів","textChars":45,"textLines":1,"bbox":[525.12,337.92,273.6,52.8]}
+{"kind":"shape","id":"sh/pcvm1wza","slide":10,"name":"Google Shape;529;p12","bbox":[796.8,330.24,110.4,28.8]}
+{"kind":"textbox","id":"sh/z6ho7q1c","slide":10,"name":"Google Shape;530;p12","text":"Контрольовано","textPreview":"Контрольовано","textChars":13,"textLines":1,"bbox":[796.8,330.24,110.4,28.8]}
+{"kind":"shape","id":"sh/y58nylkr","slide":10,"name":"Google Shape;531;p12","bbox":[302.4,408.96,609.6,96]}
+{"kind":"shape","id":"sh/l8z690ji","slide":10,"name":"Google Shape;532;p12","bbox":[313.92,420.48,96,26.88]}
+{"kind":"textbox","id":"sh/k7q50v2x","slide":10,"name":"Google Shape;533;p12","text":"Середній","textPreview":"Середній","textChars":8,"textLines":1,"bbox":[313.92,420.48,96,26.88]}
+{"kind":"textbox","id":"sh/7ahoba18","slide":10,"name":"Google Shape;534;p12","text":"null неможливо типізувати","textPreview":"null неможливо типізувати","textChars":25,"textLines":1,"bbox":[313.92,453.12,182.4,43.2]}
+{"kind":"shape","id":"sh/ojyx8f2l","slide":10,"name":"Google Shape;535;p12","bbox":[511.68,423.36,0,69.12]}
+{"kind":"textbox","id":"sh/9cj6d0je","slide":10,"name":"Google Shape;536;p12","text":"МИТИГАЦІЯ:","textPreview":"МИТИГАЦІЯ:","textChars":10,"textLines":1,"bbox":[525.12,418.56,105.6,24]}
+{"kind":"textbox","id":"sh/8bqp4vit","slide":10,"name":"Google Shape;537;p12","text":"Зберігати null; замінювати лише за явною schema/rule","textPreview":"Зберігати null; замінювати лише за явною schema/rule","textChars":52,"textLines":1,"bbox":[525.12,445.44,273.6,52.8]}
+{"kind":"shape","id":"sh/nexoz614","slide":10,"name":"Google Shape;538;p12","bbox":[796.8,437.76,110.4,28.8]}
+{"kind":"textbox","id":"sh/2donq1kj","slide":10,"name":"Google Shape;539;p12","text":"Прийнято","textPreview":"Прийнято","textChars":8,"textLines":1,"bbox":[796.8,437.76,110.4,28.8]}
+{"kind":"notes","id":"nt/m90b6t0r","slide":10,"text":""}
+{"kind":"slide","id":"sl/jetc3ut0","slide":11,"title":"JSON MOCK GENERATOR","textShapes":18}
+{"kind":"shape","id":"sh/zqtk7e5o","slide":11,"name":"Google Shape;545;p13","bbox":[0,59.52,292.8,480.48]}
+{"kind":"shape","id":"sh/ovi18fm1","slide":11,"name":"Google Shape;546;p13","bbox":[292.8,59.52,0,480.48]}
+{"kind":"textbox","id":"sh/lsv29onu","slide":11,"name":"Google Shape;547;p13","text":"JSON MOCK GENERATOR","textPreview":"JSON MOCK GENERATOR","textChars":19,"textLines":1,"bbox":[19.2,76.8,254.4,24]}
+{"kind":"textbox","id":"sh/ilo3qdon","slide":11,"name":"Google Shape;548;p13","text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[19.2,103.68,254.4,86.4]}
+{"kind":"shape","id":"sh/y5g3et0b","slide":11,"name":"Google Shape;549;p13","bbox":[19.2,198.72,254.4,0]}
+{"kind":"textbox","id":"sh/tgz69c7a","slide":11,"name":"Google Shape;550;p13","text":"Lessons = зрілість","textPreview":"Lessons = зрілість","textChars":18,"textLines":1,"bbox":[19.2,211.2,254.4,62.4]}
+{"kind":"textbox","id":"sh/sfq5g7qp","slide":11,"name":"Google Shape;551;p13","text":"Найсильніші рішення — local-first і сувора пост-валидація.\n\nНаступна ітерація має раніше формалізувати provider interface, eval set і правила чутливих даних.","textPreview":"Найсильніші рішення — local-first і сувора пост-валидація. |  | Наступна ітерація має раніше формалізувати provider interface, eval set і...","textChars":157,"textLines":3,"bbox":[19.2,282.24,254.4,249.6]}
+{"kind":"textbox","id":"sh/reho72p4","slide":11,"name":"Google Shape;552;p13","text":"Що спрацювало — і що змінимо","textPreview":"Що спрацювало — і що змінимо","textChars":28,"textLines":1,"bbox":[24,3.84,912,55.68]}
+{"kind":"shape","id":"sh/6903it07","slide":11,"name":"Google Shape;553;p13","bbox":[0,59.52,960,0]}
+{"kind":"textbox","id":"sh/5cz65s7y","slide":11,"name":"Google Shape;554;p13","text":"LESSONS LEARNED  →","textPreview":"LESSONS LEARNED  →","textChars":18,"textLines":1,"bbox":[302.4,64.32,609.6,19.2]}
+{"kind":"shape","id":"sh/8bilk3id","slide":11,"name":"Google Shape;555;p13","bbox":[302.4,86.4,609.6,0]}
+{"kind":"shape","id":"sh/jaxo32p8","slide":11,"name":"Google Shape;556;p13","bbox":[302.4,86.4,295.2,216]}
+{"kind":"textbox","id":"sh/i9onax8n","slide":11,"name":"Google Shape;557;p13","text":"✓ Спрацювало","textPreview":"✓ Спрацювало","textChars":12,"textLines":1,"bbox":[316.8,97.92,266.4,26.88]}
+{"kind":"textbox","id":"sh/p8j6hw7i","slide":11,"name":"Google Shape;558;p13","text":"Fallback після AI","textPreview":"Fallback після AI","textChars":17,"textLines":1,"bbox":[316.8,128.64,266.4,36.48]}
+{"kind":"shape","id":"sh/5sv65cj6","slide":11,"name":"Google Shape;559;p13","bbox":[321.6,169.92,256.8,0]}
+{"kind":"textbox","id":"sh/8n2h0zi5","slide":11,"name":"Google Shape;560;p13","text":"Невалідна або недоступна AI-відповідь не ламає результат.","textPreview":"Невалідна або недоступна AI-відповідь не ламає результат.","textChars":57,"textLines":1,"bbox":[316.8,179.52,266.4,113.28]}
+{"kind":"shape","id":"sh/9obi94jq","slide":11,"name":"Google Shape;561;p13","bbox":[616.8,86.4,295.2,216]}
+{"kind":"textbox","id":"sh/m1kzyp0z","slide":11,"name":"Google Shape;562;p13","text":"✓ Спрацювало","textPreview":"✓ Спрацювало","textChars":12,"textLines":1,"bbox":[631.2,97.92,266.4,26.88]}
+{"kind":"textbox","id":"sh/n2tg7u1k","slide":11,"name":"Google Shape;563;p13","text":"Незалежні pipeline steps","textPreview":"Незалежні pipeline steps","textChars":24,"textLines":1,"bbox":[631.2,128.64,266.4,36.48]}
+{"kind":"shape","id":"sh/svmpg72x","slide":11,"name":"Google Shape;564;p13","bbox":[636,169.92,256.8,0]}
+{"kind":"textbox","id":"sh/l0by5kju","slide":11,"name":"Google Shape;565;p13","text":"Кроки легко тестувати й переносити у graph orchestration.","textPreview":"Кроки легко тестувати й переносити у graph orchestration.","textChars":57,"textLines":1,"bbox":[631.2,179.52,266.4,113.28]}
+{"kind":"shape","id":"sh/yx0zup03","slide":11,"name":"Google Shape;566;p13","bbox":[302.4,318.72,295.2,216]}
+{"kind":"textbox","id":"sh/zy9g3u1o","slide":11,"name":"Google Shape;567;p13","text":"↺ Зробили б раніше","textPreview":"↺ Зробили б раніше","textChars":18,"textLines":1,"bbox":[316.8,330.24,266.4,26.88]}
+{"kind":"textbox","id":"sh/cvihsf2x","slide":11,"name":"Google Shape;568;p13","text":"Provider abstraction","textPreview":"Provider abstraction","textChars":20,"textLines":1,"bbox":[316.8,360.96,266.4,36.48]}
+{"kind":"shape","id":"sh/hw3e5wby","slide":11,"name":"Google Shape;569;p13","bbox":[321.6,402.24,256.8,0]}
+{"kind":"textbox","id":"sh/fqp0balk","slide":11,"name":"Google Shape;570;p13","text":"Зменшило б зв’язність з OpenAI та спростило Ollama/Anthropic.","textPreview":"Зменшило б зв’язність з OpenAI та спростило Ollama/Anthropic.","textChars":61,"textLines":1,"bbox":[316.8,411.84,266.4,113.28]}
+{"kind":"shape","id":"sh/epgz254z","slide":11,"name":"Google Shape;571;p13","bbox":[616.8,318.72,295.2,216]}
+{"kind":"textbox","id":"sh/1sridk3a","slide":11,"name":"Google Shape;572;p13","text":"↺ Зробили б раніше","textPreview":"↺ Зробили б раніше","textChars":18,"textLines":1,"bbox":[631.2,330.24,266.4,26.88]}
+{"kind":"textbox","id":"sh/gryh4fm5","slide":11,"name":"Google Shape;573;p13","text":"Пілотний eval set","textPreview":"Пілотний eval set","textChars":17,"textLines":1,"bbox":[631.2,360.96,266.4,36.48]}
+{"kind":"shape","id":"sh/4jex0bap","slide":11,"name":"Google Shape;574;p13","bbox":[636,402.24,256.8,0]}
+{"kind":"textbox","id":"sh/2t0z654v","slide":11,"name":"Google Shape;575;p13","text":"Дав би baseline для часу, semantic quality і business value.","textPreview":"Дав би baseline для часу, semantic quality і business value.","textChars":60,"textLines":1,"bbox":[631.2,411.84,266.4,113.28]}
+{"kind":"notes","id":"nt/jetc3ut0","slide":11,"text":""}
+{"kind":"slide","id":"sl/8f2psfyx","slide":12,"title":"JSON MOCK GENERATOR","textShapes":23}
+{"kind":"shape","id":"sh/zut8jyt4","slide":12,"name":"Google Shape;581;p14","bbox":[0,59.52,292.8,480.48]}
+{"kind":"shape","id":"sh/lsbu9obu","slide":12,"name":"Google Shape;582;p14","bbox":[292.8,59.52,0,480.48]}
+{"kind":"textbox","id":"sh/lgbql8ra","slide":12,"name":"Google Shape;583;p14","text":"JSON MOCK GENERATOR","textPreview":"JSON MOCK GENERATOR","textChars":19,"textLines":1,"bbox":[19.2,76.8,254.4,24]}
+{"kind":"textbox","id":"sh/mhk7udsv","slide":12,"name":"Google Shape;584;p14","text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[19.2,103.68,254.4,86.4]}
+{"kind":"shape","id":"sh/3ydczy9s","slide":12,"name":"Google Shape;585;p14","bbox":[19.2,198.72,254.4,0]}
+{"kind":"textbox","id":"sh/8jmpwnal","slide":12,"name":"Google Shape;586;p14","text":"Roadmap + KPIs","textPreview":"Roadmap + KPIs","textChars":14,"textLines":1,"bbox":[19.2,211.2,254.4,62.4]}
+{"kind":"textbox","id":"sh/9kvqp8r6","slide":12,"name":"Google Shape;587;p14","text":"Наступна фаза починається не з нових features, а з контрольованого пілота.\n\nКожен крок має measurable exit criterion і рішення go/no-go.","textPreview":"Наступна фаза починається не з нових features, а з контрольованого пілота. |  | Кожен крок має measurable exit criterion і рішення go/no-go.","textChars":136,"textLines":3,"bbox":[19.2,282.24,254.4,249.6]}
+{"kind":"textbox","id":"sh/al47ydsr","slide":12,"name":"Google Shape;588;p14","text":"90 днів до production-рішення","textPreview":"90 днів до production-рішення","textChars":29,"textLines":1,"bbox":[24,3.84,912,55.68]}
+{"kind":"shape","id":"sh/vutsve9w","slide":12,"name":"Google Shape;589;p14","bbox":[0,59.52,960,0]}
+{"kind":"textbox","id":"sh/5gfahcbe","slide":12,"name":"Google Shape;590;p14","text":"ROADMAP  →","textPreview":"ROADMAP  →","textChars":10,"textLines":1,"bbox":[302.4,64.32,609.6,19.2]}
+{"kind":"shape","id":"sh/hwbuxor2","slide":12,"name":"Google Shape;591;p14","bbox":[302.4,86.4,609.6,0]}
+{"kind":"shape","id":"sh/jexsfmto","slide":12,"name":"Google Shape;592;p14","bbox":[302.4,86.4,190.4,276.48]}
+{"kind":"textbox","id":"sh/idormhc3","slide":12,"name":"Google Shape;593;p14","text":"0–30 днів","textPreview":"0–30 днів","textChars":9,"textLines":1,"bbox":[313.92,97.92,167.36,26.88]}
+{"kind":"textbox","id":"sh/t4zalwbq","slide":12,"name":"Google Shape;594;p14","text":"Пілот","textPreview":"Пілот","textChars":5,"textLines":1,"bbox":[313.92,129.6,167.36,40.32]}
+{"kind":"shape","id":"sh/wby9sfqx","slide":12,"name":"Google Shape;595;p14","bbox":[321.6,174.72,152,0]}
+{"kind":"textbox","id":"sh/rihsjmtk","slide":12,"name":"Google Shape;596;p14","text":"▸ 3 репрезентативні JSON-набори","textPreview":"▸ 3 репрезентативні JSON-набори","textChars":31,"textLines":1,"bbox":[313.92,187.2,167.36,52.8]}
+{"kind":"textbox","id":"sh/6h8bqhcz","slide":12,"name":"Google Shape;597;p14","text":"▸ baseline часу та mismatch rate","textPreview":"▸ baseline часу та mismatch rate","textChars":32,"textLines":1,"bbox":[313.92,242.88,167.36,52.8]}
+{"kind":"textbox","id":"sh/18japwbm","slide":12,"name":"Google Shape;598;p14","text":"▸ AI/privacy review","textPreview":"▸ AI/privacy review","textChars":19,"textLines":1,"bbox":[313.92,298.56,167.36,52.8]}
+{"kind":"shape","id":"sh/g7qtwru1","slide":12,"name":"Google Shape;599;p14","bbox":[512,86.4,190.4,276.48]}
+{"kind":"textbox","id":"sh/hove1sv2","slide":12,"name":"Google Shape;600;p14","text":"31–60 днів","textPreview":"31–60 днів","textChars":10,"textLines":1,"bbox":[523.52,97.92,167.36,26.88]}
+{"kind":"textbox","id":"sh/gnmx8neh","slide":12,"name":"Google Shape;601;p14","text":"Hardening","textPreview":"Hardening","textChars":9,"textLines":1,"bbox":[523.52,129.6,167.36,40.32]}
+{"kind":"shape","id":"sh/jy983apo","slide":12,"name":"Google Shape;602;p14","bbox":[531.2,174.72,152,0]}
+{"kind":"textbox","id":"sh/ul4f6dwb","slide":12,"name":"Google Shape;603;p14","text":"▸ OIDC і ролі","textPreview":"▸ OIDC і ролі","textChars":13,"textLines":1,"bbox":[523.52,187.2,167.36,52.8]}
+{"kind":"textbox","id":"sh/psfy5svy","slide":12,"name":"Google Shape;604;p14","text":"▸ encrypted retention policy","textPreview":"▸ encrypted retention policy","textChars":28,"textLines":1,"bbox":[523.52,242.88,167.36,52.8]}
+{"kind":"textbox","id":"sh/4r6xc7et","slide":12,"name":"Google Shape;605;p14","text":"▸ provider interface + local LLM","textPreview":"▸ provider interface + local LLM","textChars":32,"textLines":1,"bbox":[523.52,298.56,167.36,52.8]}
+{"kind":"shape","id":"sh/3qxg32d8","slide":12,"name":"Google Shape;606;p14","bbox":[721.6,86.4,190.4,276.48]}
+{"kind":"textbox","id":"sh/2pofaxwn","slide":12,"name":"Google Shape;607;p14","text":"61–90 днів","textPreview":"61–90 днів","textChars":10,"textLines":1,"bbox":[733.12,97.92,167.36,26.88]}
+{"kind":"textbox","id":"sh/dgzy9cva","slide":12,"name":"Google Shape;608;p14","text":"Scale decision","textPreview":"Scale decision","textChars":14,"textLines":1,"bbox":[733.12,129.6,167.36,40.32]}
+{"kind":"shape","id":"sh/5wzipg7i","slide":12,"name":"Google Shape;609;p14","bbox":[740.8,174.72,152,0]}
+{"kind":"textbox","id":"sh/a10ba9c7","slide":12,"name":"Google Shape;610;p14","text":"▸ JSON Schema import/export","textPreview":"▸ JSON Schema import/export","textChars":27,"textLines":1,"bbox":[733.12,187.2,167.36,52.8]}
+{"kind":"textbox","id":"sh/b29c3ets","slide":12,"name":"Google Shape;611;p14","text":"▸ LangGraph4j orchestration","textPreview":"▸ LangGraph4j orchestration","textChars":27,"textLines":1,"bbox":[733.12,242.88,167.36,52.8]}
+{"kind":"textbox","id":"sh/w3idcjud","slide":12,"name":"Google Shape;612;p14","text":"▸ file export і usage metrics","textPreview":"▸ file export і usage metrics","textChars":29,"textLines":1,"bbox":[733.12,298.56,167.36,52.8]}
+{"kind":"textbox","id":"sh/x4ru54by","slide":12,"name":"Google Shape;613;p14","text":"Exit KPIs через 90 днів:","textPreview":"Exit KPIs через 90 днів:","textChars":24,"textLines":1,"bbox":[302.4,379.2,240,28.8]}
+{"kind":"shape","id":"sh/yp0ve9c3","slide":12,"name":"Google Shape;614;p14","bbox":[302.4,414.72,609.6,74.88]}
+{"kind":"textbox","id":"sh/jqtc7eto","slide":12,"name":"Google Shape;615;p14","text":"0 structural mismatches · ≥50% швидше fixture · 0 PII findings · 100% eval runs traceable","textPreview":"0 structural mismatches · ≥50% швидше fixture · 0 PII findings · 100% eval runs traceable","textChars":89,"textLines":1,"bbox":[321.6,416.64,571.2,69.12]}
+{"kind":"notes","id":"nt/8f2psfyx","slide":12,"text":""}
+{"kind":"slide","id":"sl/hgzapcr6","slide":13,"title":"JSON MOCK GENERATOR","textShapes":13}
+{"kind":"shape","id":"sh/9grulsja","slide":13,"name":"Google Shape;621;p15","bbox":[0,59.52,292.8,480.48]}
+{"kind":"shape","id":"sh/cfm1kfil","slide":13,"name":"Google Shape;622;p15","bbox":[292.8,59.52,0,480.48]}
+{"kind":"textbox","id":"sh/ne9cji14","slide":13,"name":"Google Shape;623;p15","text":"JSON MOCK GENERATOR","textPreview":"JSON MOCK GENERATOR","textChars":19,"textLines":1,"bbox":[19.2,76.8,254.4,24]}
+{"kind":"textbox","id":"sh/wj2dgn2l","slide":13,"name":"Google Shape;624;p15","text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[19.2,103.68,254.4,86.4]}
+{"kind":"shape","id":"sh/3qd07q1o","slide":13,"name":"Google Shape;625;p15","bbox":[19.2,198.72,254.4,0]}
+{"kind":"textbox","id":"sh/ah0vexkv","slide":13,"name":"Google Shape;626;p15","text":"Завершення = рішення","textPreview":"Завершення = рішення","textChars":20,"textLines":1,"bbox":[19.2,211.2,254.4,62.4]}
+{"kind":"textbox","id":"sh/bi9cni10","slide":13,"name":"Google Shape;627;p15","text":"MVP демонструє технічну життєздатність: аналіз, генерація, fallback і structural gate працюють у єдиному full-stack flow.\n\nТепер пілот має підтвердити вимірювану економію часу.","textPreview":"MVP демонструє технічну життєздатність: аналіз, генерація, fallback і structural gate працюють у єдиному full-stack flow. |  | Тепер піло...","textChars":176,"textLines":3,"bbox":[19.2,282.24,254.4,249.6]}
+{"kind":"textbox","id":"sh/cnyt432h","slide":13,"name":"Google Shape;628;p15","text":"MVP готовий до контрольованого пілота","textPreview":"MVP готовий до контрольованого пілота","textChars":37,"textLines":1,"bbox":[24,3.84,912,55.68]}
+{"kind":"shape","id":"sh/ihs3itkv","slide":13,"name":"Google Shape;629;p15","bbox":[0,59.52,960,0]}
+{"kind":"textbox","id":"sh/v2xgj6lk","slide":13,"name":"Google Shape;630;p15","text":"NEXT STEP  →","textPreview":"NEXT STEP  →","textChars":12,"textLines":1,"bbox":[302.4,64.32,609.6,19.2]}
+{"kind":"shape","id":"sh/wfqlgj2p","slide":13,"name":"Google Shape;631;p15","bbox":[302.4,86.4,609.6,0]}
+{"kind":"textbox","id":"sh/h4fylg3q","slide":13,"name":"Google Shape;632;p15","text":"Доставлено та підтверджено:","textPreview":"Доставлено та підтверджено:","textChars":27,"textLines":1,"bbox":[302.4,86.4,609.6,28.8]}
+{"kind":"shape","id":"sh/g36xsbm5","slide":13,"name":"Google Shape;633;p15","bbox":[302.4,122.88,609.6,49.92]}
+{"kind":"textbox","id":"sh/7edgfml8","slide":13,"name":"Google Shape;634;p15","text":"✓ Full-stack workflow: React → REST → pipeline","textPreview":"✓ Full-stack workflow: React → REST → pipeline","textChars":46,"textLines":1,"bbox":[321.6,122.88,571.2,49.92]}
+{"kind":"shape","id":"sh/6d4fmh43","slide":13,"name":"Google Shape;635;p15","bbox":[302.4,185.28,609.6,49.92]}
+{"kind":"textbox","id":"sh/tgvyhw3e","slide":13,"name":"Google Shape;636;p15","text":"✓ Local-first generation + optional OpenAI","textPreview":"✓ Local-first generation + optional OpenAI","textChars":42,"textLines":1,"bbox":[321.6,185.28,571.2,49.92]}
+{"kind":"shape","id":"sh/8fmxormt","slide":13,"name":"Google Shape;637;p15","bbox":[302.4,247.68,609.6,49.92]}
+{"kind":"textbox","id":"sh/jatwbmlc","slide":13,"name":"Google Shape;638;p15","text":"✓ 7/7 backend tests, frontend lint і production build","textPreview":"✓ 7/7 backend tests, frontend lint і production build","textChars":53,"textLines":1,"bbox":[321.6,247.68,571.2,49.92]}
+{"kind":"shape","id":"sh/z6lcfix0","slide":13,"name":"Google Shape;639;p15","bbox":[302.4,324.48,609.6,0]}
+{"kind":"textbox","id":"sh/ehojmp0b","slide":13,"name":"Google Shape;640;p15","text":"Наступний крок:","textPreview":"Наступний крок:","textChars":15,"textLines":1,"bbox":[302.4,337.92,609.6,28.8]}
+{"kind":"shape","id":"sh/zixkfahw","slide":13,"name":"Google Shape;641;p15","bbox":[302.4,374.4,609.6,74.88]}
+{"kind":"shape","id":"sh/q1cv2twj","slide":13,"name":"Google Shape;642;p15","bbox":[302.4,374.4,609.6,0]}
+{"kind":"textbox","id":"sh/lkf2hkz2","slide":13,"name":"Google Shape;643;p15","text":"Запустити пілот на 3 JSON-наборах, зафіксувати baseline й через 30 днів ухвалити go/no-go.","textPreview":"Запустити пілот на 3 JSON-наборах, зафіксувати baseline й через 30 днів ухвалити go/no-go.","textChars":90,"textLines":1,"bbox":[321.6,376.32,571.2,71.04]}
+{"kind":"textbox","id":"sh/qt4ji50f","slide":13,"name":"Google Shape;644;p15","text":"Рішення готове до демонстрації · 12 липня 2026","textPreview":"Рішення готове до демонстрації · 12 липня 2026","textChars":46,"textLines":1,"bbox":[302.4,466.56,609.6,26.88]}
+{"kind":"notes","id":"nt/hgzapcr6","slide":13,"text":""}

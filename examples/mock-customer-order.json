@@ -1,0 +1,30 @@
+{
+  "customer": {
+    "id": "01ef88ea-9af8-4c1f-a572-9b1a0da82687",
+    "firstName": "Marta",
+    "lastName": "Miller",
+    "email": "olena.koval.mock482@example.com",
+    "phone": "+380 93 748 21 06",
+    "registeredAt": "2025-12-03T09:24:00Z",
+    "active": false,
+    "shippingAddress": {
+      "city": "Lviv",
+      "country": "Portugal",
+      "postalCode": "01001 sample"
+    }
+  },
+  "order": {
+    "number": "ORD-10482 sample",
+    "status": "active",
+    "currency": "USD",
+    "totalAmount": 171.24,
+    "items": [
+      {
+        "sku": "SKU-8841 sample",
+        "name": "Sofia Rossi",
+        "quantity": 2,
+        "unitPrice": 135.31
+      }
+    ]
+  }
+}

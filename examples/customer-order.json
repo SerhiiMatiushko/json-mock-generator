@@ -1,0 +1,30 @@
+{
+  "customer": {
+    "id": "c4c7ce98-7348-4b35-a85c-cbe7b3f60629",
+    "firstName": "Olena",
+    "lastName": "Koval",
+    "email": "olena.koval@example.com",
+    "phone": "+380 67 123 45 67",
+    "registeredAt": "2025-11-18T09:24:00Z",
+    "active": true,
+    "shippingAddress": {
+      "city": "Kyiv",
+      "country": "Ukraine",
+      "postalCode": "01001"
+    }
+  },
+  "order": {
+    "number": "ORD-10482",
+    "status": "processing",
+    "currency": "EUR",
+    "totalAmount": 149.90,
+    "items": [
+      {
+        "sku": "SKU-8841",
+        "name": "Wireless keyboard",
+        "quantity": 1,
+        "unitPrice": 149.90
+      }
+    ]
+  }
+}
